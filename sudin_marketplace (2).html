@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudin Business Solutions – Industrial Consultancy & Business Marketplace | Est. 1989</title>
+<meta name="description" content="Sudin Business Solutions – India's trusted industrial consultancy for sick unit rehabilitation, sugar plant engineering, business marketplace and more. Est. 1989.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --indigo:    #1F618D;
+  --indigo-dk: #154360;
+  --true:      #2E86C1;
+  --dodger:    #3498DB;
+  --sky-tint:  #D6EAF8;
+  --sky-mid:   #AED6F1;
+  --sky-pale:  #EBF5FB;
+
+  --action:    #D44000;
+  --action-dk: #B03700;
+  --action-lt: #F05A1A;
+
+  --gold:      #E8A020;
+  --gold-lt:   #F5C842;
+  --gold-pale: #FEF6E4;
+
+  --white:     #FFFFFF;
+  --offwhite:  #F8F9FA;
+  --grey-lt:   #F0F3F4;
+  --grey-md:   #D5D8DC;
+  --grey-dk:   #85929E;
+
+  --text:      #1C2833;
+  --text-md:   #2C3E50;
+  --text-lt:   #5D6D7E;
+
+  --shadow-sm: 0 2px 8px rgba(31,97,141,0.08);
+  --shadow:    0 4px 20px rgba(31,97,141,0.12);
+  --shadow-lg: 0 8px 40px rgba(31,97,141,0.18);
+  --shadow-xl: 0 16px 60px rgba(31,97,141,0.22);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;background:var(--offwhite);color:var(--text);line-height:1.65;font-size:15px;overflow-x:hidden;}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-left{opacity:0;transform:translateX(-22px);transition:opacity .55s ease,transform .55s ease;}
+.reveal-left.visible{opacity:1;transform:translateX(0);}
+.reveal-right{opacity:0;transform:translateX(22px);transition:opacity .55s ease,transform .55s ease;}
+.reveal-right.visible{opacity:1;transform:translateX(0);}
+.reveal-d1{transition-delay:.08s;}
+.reveal-d2{transition-delay:.14s;}
+.reveal-d3{transition-delay:.18s;}
+.reveal-d4{transition-delay:.22s;}
+.reveal-d5{transition-delay:.26s;}
+.reveal-d6{transition-delay:.30s;}
+
+.page{display:none;}
+.page.active{display:block;}
+
+.topbar{background:var(--indigo-dk);padding:7px 0;position:relative;z-index:1001;}
+.tb{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;}
+.tb-left{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+.tb-left a,.tb-left span{font-size:12px;color:rgba(255,255,255,.7);text-decoration:none;transition:.2s;}
+.tb-left a:hover{color:var(--gold-lt);}
+.tb-sep{color:rgba(255,255,255,.2);}
+.tb-right{display:flex;gap:8px;}
+.tb-btn{font-size:11.5px;padding:4px 16px;border-radius:20px;text-decoration:none;font-weight:700;letter-spacing:.3px;transition:.2s;}
+.tb-login{background:transparent;color:rgba(255,255,255,.8)!important;border:1px solid rgba(255,255,255,.25);}
+.tb-login:hover{border-color:var(--gold);color:var(--gold)!important;}
+.tb-reg{background:var(--action);color:var(--white)!important;border:1px solid var(--action);}
+.tb-reg:hover{background:var(--action-dk);}
+
+nav{background:var(--white);position:sticky;top:0;z-index:1000;box-shadow:0 2px 16px rgba(31,97,141,0.10);}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:72px;}
+.logo{display:flex;align-items:center;gap:13px;text-decoration:none;}
+.logo-icon{width:46px;height:46px;background:var(--indigo);border-radius:10px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;}
+.logo-icon img{height:28px;width:auto;filter:brightness(10);}
+.logo-icon-fallback{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);}
+.logo-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--indigo);line-height:1.15;}
+.logo-tag{font-size:9.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--grey-dk);margin-top:1px;font-weight:600;}
+.logo-img-wrap{height:52px;display:flex;align-items:center;flex-shrink:0;}
+.logo-img{height:48px;width:auto;display:block;object-fit:contain;max-width:180px;}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none;}
+.nav-links a{text-decoration:none;color:var(--text-md);font-size:13.5px;font-weight:600;padding:8px 14px;display:block;border-radius:6px;transition:.2s;white-space:nowrap;}
+.nav-links a:hover{color:var(--indigo);background:var(--sky-pale);}
+.nav-links a.active{color:var(--indigo);background:var(--sky-pale);}
+.nav-cta{background:var(--action)!important;color:var(--white)!important;border-radius:8px!important;padding:9px 20px!important;letter-spacing:.2px;}
+.nav-cta:hover{background:var(--action-dk)!important;color:var(--white)!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none;}
+.hamburger span{width:24px;height:2.5px;background:var(--indigo);border-radius:2px;transition:.3s;display:block;}
+
+section{padding:80px 0;}
+.container{max-width:1200px;margin:0 auto;padding:0 24px;}
+.section-label{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--action);font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.section-label::before{content:'';width:22px;height:2.5px;background:var(--gold);border-radius:2px;display:inline-block;flex-shrink:0;}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(26px,3.2vw,40px);font-weight:700;color:var(--indigo-dk);line-height:1.18;margin-bottom:12px;}
+.section-sub{color:var(--text-lt);font-size:15px;max-width:580px;line-height:1.8;}
+.gold-bar{width:50px;height:3px;background:var(--gold);margin:14px 0 20px;border-radius:2px;}
+.gold-bar-c{margin:14px auto 20px;}
+.center-head{text-align:center;}
+.center-head .section-label{justify-content:center;}
+.center-head .section-sub{margin:0 auto;}
+
+.btn-action{background:var(--action);color:var(--white);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block;border:2px solid var(--action);transition:.2s;cursor:pointer;letter-spacing:.2px;}
+.btn-action:hover{background:var(--action-dk);border-color:var(--action-dk);}
+.btn-indigo{background:var(--indigo);color:var(--white);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block;border:2px solid var(--indigo);transition:.2s;cursor:pointer;}
+.btn-indigo:hover{background:var(--indigo-dk);border-color:var(--indigo-dk);}
+.btn-outline{background:transparent;color:var(--indigo);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block;border:2px solid var(--indigo);transition:.2s;cursor:pointer;}
+.btn-outline:hover{background:var(--indigo);color:var(--white);}
+.btn-ghost{background:rgba(255,255,255,.1);color:var(--white);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;display:inline-block;border:2px solid rgba(255,255,255,.35);transition:.2s;cursor:pointer;backdrop-filter:blur(4px);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.7);}
+
+.pg-hdr{background:linear-gradient(135deg,var(--indigo-dk) 0%,var(--indigo) 100%);padding:56px 0;position:relative;overflow:hidden;}
+.pg-hdr::before{content:'';position:absolute;top:-60px;right:-80px;width:300px;height:300px;background:rgba(240,180,41,.07);border-radius:50%;}
+.pg-hdr::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--action));}
+.pg-hdr-in{position:relative;z-index:1;}
+.pg-hdr h1{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,44px);font-weight:700;color:var(--white);margin-bottom:8px;}
+.pg-hdr-sub{font-size:15px;color:rgba(255,255,255,.6);font-weight:400;max-width:550px;margin-bottom:14px;}
+.breadcrumb{font-size:12.5px;color:rgba(255,255,255,.45);font-weight:500;}
+.breadcrumb a{color:var(--gold-lt);text-decoration:none;}
+.breadcrumb a:hover{text-decoration:underline;}
+
+.hero{position:relative;width:100%;height:600px;overflow:hidden;background:#0a1f2e;}
+.hero-slider{position:absolute;inset:0;}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;}
+.hero-slide.active{opacity:1;}
+.hero-slide img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block;}
+
+.hero-textbox{
+  position:absolute;bottom:60px;left:40px;z-index:4;
+  background:rgba(255,255,255,.88);
+  padding:20px 26px;max-width:400px;min-width:260px;
+  border-left:4px solid var(--action);
+  box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+.hero-textbox h2{
+  font-family:'Playfair Display',serif;
+  font-size:21px;font-weight:700;color:var(--text);
+  line-height:1.35;margin-bottom:8px;
+}
+.hero-textbox p{font-size:13px;color:var(--text-lt);line-height:1.65;margin:0;}
+
+.hero-arrow{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+  width:46px;height:46px;
+  background:rgba(0,0,0,.38);
+  border:2px solid rgba(255,255,255,.25);
+  border-radius:50%;color:#fff;font-size:22px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:.2s;line-height:1;
+}
+.hero-arrow:hover{background:var(--action);border-color:var(--action);}
+.hero-prev{left:18px;}
+.hero-next{right:18px;}
+
+.hero-dots{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:6;}
+.hdot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45);border:1.5px solid rgba(255,255,255,.7);cursor:pointer;transition:.3s;}
+.hdot.active{background:var(--action);border-color:var(--action);transform:scale(1.2);}
+
+.hero-progress{position:absolute;bottom:0;left:0;right:0;height:3px;background:rgba(0,0,0,.08);z-index:7;}
+.hero-progress-bar{height:100%;background:var(--action);width:0%;transition:width 5s linear;}
+   STATS BAR
+══════════════════════════════════════════════ */
+.stats-bar{background:var(--indigo);position:relative;}
+.stats-bar::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--action),var(--gold));}
+.stats-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);}
+@media(max-width:768px){.stats-inner{grid-template-columns:repeat(3,1fr);}}
+.stat-item{text-align:center;padding:26px 12px;border-right:1px solid rgba(255,255,255,.1);position:relative;}
+.stat-item:last-child{border-right:none;}
+.stat-num{font-family:'Playfair Display',serif;font-size:38px;font-weight:700;color:var(--gold-lt);line-height:1;display:block;}
+.stat-lbl{font-size:10.5px;color:#ffffff;text-transform:uppercase;letter-spacing:2px;margin-top:5px;font-weight:700;}
+
+.pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;}
+.pillar-card{background:var(--white);border-radius:16px;border:1px solid var(--sky-tint);padding:36px 28px;text-align:center;cursor:pointer;transition:.3s;position:relative;overflow:hidden;}
+.pillar-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--action);transform:scaleX(0);transition:.3s;transform-origin:left;}
+.pillar-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.pillar-card:hover::after{transform:scaleX(1);}
+.pillar-icon{width:64px;height:64px;border-radius:16px;background:var(--sky-pale);display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 18px;border:1px solid var(--sky-mid);transition:.3s;}
+.pillar-card:hover .pillar-icon{background:var(--action);border-color:var(--action);}
+.pillar-card h3{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--indigo-dk);margin-bottom:10px;}
+.pillar-card p{font-size:13.5px;color:var(--text-lt);line-height:1.75;}
+.pillar-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;color:var(--action);font-weight:700;margin-top:16px;}
+
+.about-2col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.img-stack{position:relative;}
+.img-main{width:100%;height:420px;object-fit:cover;object-position:center;border-radius:16px;box-shadow:var(--shadow-xl);}
+.img-badge{position:absolute;bottom:-20px;right:-20px;background:var(--indigo-dk);padding:20px 24px;border-radius:14px;text-align:center;border:3px solid var(--gold);box-shadow:var(--shadow-lg);}
+.img-badge .n{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--gold-lt);line-height:1;display:block;}
+.img-badge .t{font-size:9.5px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.65);font-weight:700;}
+.iso-tag{display:inline-flex;align-items:center;gap:7px;background:var(--sky-pale);border:1px solid var(--sky-mid);border-radius:6px;padding:6px 14px;margin-bottom:16px;font-size:12px;color:var(--indigo);font-weight:700;}
+.offer-list{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:12px;}
+.offer-list li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-md);}
+.offer-check{width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--sky-pale);border:2px solid var(--true);display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;}
+.offer-check::after{content:'✓';font-size:10px;color:var(--indigo);font-weight:700;}
+
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;margin-top:44px;}
+.svc-card{background:var(--white);border:1px solid var(--sky-tint);border-radius:14px;overflow:hidden;transition:.3s;cursor:pointer;}
+.svc-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.svc-img{width:100%;height:200px;object-fit:cover;object-position:center;transition:transform .5s;}
+.svc-card:hover .svc-img{transform:scale(1.05);}
+.svc-img-wrap{overflow:hidden;position:relative;}
+.svc-img-wrap::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(21,67,96,.2),transparent);}
+.svc-body{padding:20px 22px 24px;}
+.svc-icon{width:38px;height:38px;background:var(--sky-pale);border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:17px;border:1px solid var(--sky-mid);}
+.svc-card h3{font-family:'Playfair Display',serif;font-size:17.5px;font-weight:700;color:var(--indigo-dk);margin-bottom:8px;}
+.svc-card p{font-size:13px;color:var(--text-lt);line-height:1.7;}
+.svc-link{font-size:12.5px;color:var(--action);font-weight:700;margin-top:12px;display:inline-flex;align-items:center;gap:4px;}
+
+.why-bg{background:linear-gradient(135deg,var(--indigo-dk) 0%,#1a4f6e 100%);}
+.why-2col{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.why-img-wrap{position:relative;}
+.why-img-wrap img{width:100%;height:460px;object-fit:cover;object-position:center;border-radius:16px;}
+.why-img-border{position:absolute;inset:16px;border:2px solid rgba(232,160,32,.25);border-radius:14px;pointer-events:none;}
+.why-text .section-title{color:var(--white);}
+.why-text .section-label{color:var(--gold-lt);}
+.why-text .section-label::before{background:var(--gold);}
+.why-text .section-sub{color:rgba(255,255,255,.55);}
+.why-list{list-style:none;margin-top:26px;display:flex;flex-direction:column;gap:16px;}
+.why-li{display:flex;gap:14px;align-items:flex-start;}
+.why-check{width:28px;height:28px;min-width:28px;background:rgba(232,160,32,.12);border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;}
+.why-check::after{content:'✓';color:var(--gold-lt);font-size:11px;font-weight:700;}
+.why-li .wt{font-weight:700;color:var(--white);font-size:14px;margin-bottom:3px;}
+.why-li .wd{font-size:13px;color:rgba(255,255,255,.5);line-height:1.6;}
+
+.proc-bg{background:var(--sky-pale);}
+.proc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:50px;}
+.proc-step{text-align:center;padding:28px 12px;position:relative;}
+.proc-step:not(:last-child)::after{content:'›';position:absolute;right:-5px;top:36px;color:var(--dodger);font-size:24px;font-weight:700;}
+.proc-num{width:56px;height:56px;background:var(--indigo);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--gold-lt);margin:0 auto 14px;box-shadow:var(--shadow);}
+.proc-step h4{font-size:12.5px;font-weight:700;color:var(--indigo-dk);margin-bottom:6px;}
+.proc-step p{font-size:11.5px;color:var(--text-lt);line-height:1.5;}
+
+.lst-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;}
+.f-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px;}
+.f-tab{padding:8px 20px;border:1.5px solid var(--grey-md);border-radius:20px;font-size:13px;color:var(--text-lt);background:var(--white);cursor:pointer;transition:.2s;font-weight:600;}
+.f-tab:hover,.f-tab.active{background:var(--indigo);color:var(--white);border-color:var(--indigo);}
+.lst-card{background:var(--white);border-radius:14px;border:1px solid var(--sky-tint);overflow:hidden;transition:.3s;cursor:pointer;}
+.lst-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.lst-img-wrap{position:relative;height:190px;overflow:hidden;background:var(--grey-lt);}
+.lst-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.lst-card:hover .lst-img-wrap img{transform:scale(1.06);}
+.lst-badge{position:absolute;top:10px;left:10px;background:var(--action);color:var(--white);font-size:9.5px;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:20px;font-weight:700;}
+.lst-id{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.5);color:var(--white);font-size:10px;padding:3px 8px;border-radius:10px;font-weight:600;}
+.lst-body{padding:16px 18px 12px;}
+.lst-body h3{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--indigo-dk);margin-bottom:8px;line-height:1.3;}
+.lst-meta{display:flex;gap:12px;font-size:12px;color:var(--text-lt);flex-wrap:wrap;}
+.lst-foot{display:flex;justify-content:space-between;align-items:center;padding:11px 18px;border-top:1px solid var(--sky-pale);}
+.lst-foot-link{font-size:12.5px;color:var(--action);font-weight:700;text-decoration:none;cursor:pointer;}
+.lst-foot-link:hover{text-decoration:underline;}
+.lst-views{font-size:11px;color:var(--grey-dk);}
+
+.lst-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--sky-pale),var(--sky-tint));color:var(--text-lt);}
+.lst-placeholder .ph-icon{font-size:32px;margin-bottom:6px;opacity:.5;}
+.lst-placeholder .ph-text{font-size:11px;font-weight:600;opacity:.5;text-align:center;padding:0 12px;}
+
+.cli-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;margin-top:40px;}
+.cli-card{background:var(--white);border:1px solid var(--sky-tint);border-radius:12px;padding:22px;border-left:4px solid var(--action);transition:.2s;}
+.cli-card:hover{box-shadow:var(--shadow);border-left-color:var(--indigo);}
+.cli-head{display:flex;gap:13px;align-items:flex-start;margin-bottom:10px;}
+.cli-av{width:44px;height:44px;border-radius:50%;background:var(--indigo);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--white);min-width:44px;flex-shrink:0;}
+.cli-name{font-weight:700;font-size:13.5px;color:var(--indigo-dk);line-height:1.3;}
+.cli-loc{font-size:11.5px;color:var(--action);margin-top:3px;font-weight:700;}
+.cli-work{font-size:13px;color:var(--text-lt);line-height:1.65;font-style:italic;}
+
+.cta-banner{background:linear-gradient(135deg,var(--action-dk) 0%,var(--action) 50%,var(--action-lt) 100%);padding:72px 0;position:relative;overflow:hidden;}
+.cta-banner::before{content:'';position:absolute;top:-80px;right:-80px;width:320px;height:320px;background:rgba(255,255,255,.06);border-radius:50%;}
+.cta-banner::after{content:'';position:absolute;bottom:-60px;left:-60px;width:220px;height:220px;background:rgba(255,255,255,.04);border-radius:50%;}
+.cta-inner{position:relative;z-index:1;text-align:center;}
+.cta-eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:700;margin-bottom:14px;}
+.cta-title{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,42px);font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2;}
+.cta-sub{font-size:15px;color:rgba(255,255,255,.7);margin-bottom:34px;font-weight:300;}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.btn-wa{background:#25D366;color:var(--white);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:2px solid #25D366;transition:.2s;}
+.btn-wa:hover{background:#1da851;}
+.btn-call{background:transparent;color:var(--white);padding:13px 30px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:2px solid rgba(255,255,255,.5);transition:.2s;}
+.btn-call:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.8);}
+
+.chair-2col{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start;}
+.chair-card{background:var(--white);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-xl);border:1px solid var(--sky-tint);}
+.chair-imgwrap{position:relative;}
+.chair-imgwrap img{width:100%;height:360px;object-fit:cover;object-position:top center;}
+.chair-overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(21,67,96,.93),transparent);padding:22px 18px;}
+.chair-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--white);}
+.chair-role{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-lt);margin-top:3px;font-weight:700;}
+.chair-details{padding:18px;}
+.chair-cr{display:flex;gap:9px;align-items:center;font-size:12.5px;color:var(--text-lt);margin-bottom:8px;}
+.chair-cr a{color:var(--true);text-decoration:none;font-weight:600;}
+.chair-content p{font-size:14px;color:var(--text-md);line-height:1.85;margin-bottom:14px;}
+.comp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:28px;}
+.comp-pill{background:var(--white);border:1px solid var(--sky-tint);border-radius:10px;padding:16px;border-top:3px solid var(--indigo);transition:.2s;}
+.comp-pill:hover{border-top-color:var(--action);box-shadow:var(--shadow-sm);}
+.comp-pill h4{font-size:12.5px;font-weight:700;color:var(--indigo-dk);margin-bottom:4px;}
+.comp-pill p{font-size:11.5px;color:var(--text-lt);line-height:1.5;}
+
+.vis-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px;}
+.vis-card{background:var(--white);border:1px solid var(--sky-tint);border-radius:14px;padding:30px;transition:.2s;}
+.vis-card:hover{box-shadow:var(--shadow);border-color:var(--sky-mid);}
+.vis-icon{width:46px;height:46px;background:var(--sky-pale);border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:20px;box-shadow:var(--shadow-sm);border:1px solid var(--sky-mid);}
+.vis-card h3{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--indigo-dk);margin-bottom:10px;}
+.vis-card p{font-size:13px;color:var(--text-lt);line-height:1.72;}
+.pm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;}
+.pm-card{background:var(--indigo);padding:26px 16px;border-radius:12px;text-align:center;border-bottom:3px solid var(--gold);}
+.pm-letter{font-family:'Playfair Display',serif;font-size:48px;font-weight:700;color:var(--gold-lt);line-height:1;}
+.pm-word{font-size:13px;font-weight:700;color:var(--white);margin-top:6px;}
+.pm-desc{font-size:11px;color:rgba(255,255,255,.45);margin-top:4px;line-height:1.4;}
+
+.asl{background:var(--indigo-dk);position:relative;height:320px;overflow:hidden;}
+.asl-slide{position:absolute;inset:0;opacity:0;transition:opacity 1s;}
+.asl-slide.active{opacity:1;}
+.asl-slide img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.55);}
+.asl-cap{position:absolute;bottom:0;left:0;right:0;padding:22px 36px;background:linear-gradient(to top,rgba(21,67,96,.88),transparent);color:var(--white);font-size:15px;font-weight:300;max-width:760px;line-height:1.6;}
+
+.con-2col{display:grid;grid-template-columns:1fr 1.4fr;gap:50px;align-items:start;}
+.con-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px;}
+.con-icon{width:46px;height:46px;min-width:46px;background:var(--indigo);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.con-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--grey-dk);font-weight:700;margin-bottom:3px;}
+.con-val,.con-val a{font-size:13.5px;color:var(--text-md);text-decoration:none;display:block;line-height:1.65;}
+.con-val a:hover{color:var(--action);}
+.con-form{background:var(--white);border-radius:16px;padding:34px;box-shadow:var(--shadow-lg);border:1px solid var(--sky-tint);}
+.con-form h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;margin-bottom:24px;color:var(--indigo-dk);}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.fg{margin-bottom:14px;}
+.fg label{display:block;font-size:10.5px;font-weight:700;color:var(--indigo);margin-bottom:5px;text-transform:uppercase;letter-spacing:.8px;}
+.fg input,.fg textarea,.fg select{width:100%;padding:11px 14px;border:1.5px solid var(--sky-mid);border-radius:8px;font-family:'Nunito',sans-serif;font-size:14px;color:var(--text);background:var(--offwhite);transition:.2s;outline:none;}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--dodger);background:var(--white);box-shadow:0 0 0 3px rgba(52,152,219,.08);}
+.fg textarea{height:110px;resize:vertical;}
+.f-submit{width:100%;background:var(--action);color:var(--white);border:none;padding:13px;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer;font-family:'Nunito',sans-serif;letter-spacing:.3px;transition:.2s;}
+.f-submit:hover{background:var(--action-dk);}
+
+.det-2col{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start;}
+.det-main{width:100%;height:320px;object-fit:cover;object-position:center;border-radius:13px;border:1px solid var(--sky-mid);}
+.det-thumbs{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;}
+.det-thumb{width:78px;height:58px;object-fit:cover;border-radius:8px;cursor:pointer;border:2px solid transparent;transition:.2s;}
+.det-thumb:hover,.det-thumb.active{border-color:var(--action);}
+.det-info{background:var(--white);border:1px solid var(--sky-tint);border-radius:14px;padding:28px;box-shadow:var(--shadow);}
+.det-badge{display:inline-block;background:var(--action);color:var(--white);font-size:10px;letter-spacing:1px;padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:700;}
+.det-info h2{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--indigo-dk);margin-bottom:18px;line-height:1.25;}
+.det-specs{display:flex;flex-direction:column;margin-bottom:20px;}
+.det-spec{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--sky-pale);font-size:13px;}
+.det-spec:last-child{border-bottom:none;}
+.sk{color:var(--text-lt);font-weight:600;}
+.sv{color:var(--indigo-dk);font-weight:700;}
+.enq-form{background:var(--sky-pale);border:1px solid var(--sky-tint);border-radius:12px;padding:22px;margin-top:16px;}
+.enq-form h4{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;margin-bottom:14px;color:var(--indigo-dk);}
+.cats-box{background:var(--white);border:1px solid var(--sky-tint);border-radius:12px;padding:20px;margin-top:20px;}
+.cats-box h4{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;margin-bottom:12px;color:var(--indigo-dk);padding-bottom:10px;border-bottom:2px solid var(--gold);}
+.cat-list{list-style:none;}
+.cat-list li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--sky-pale);font-size:13px;color:var(--text-md);cursor:pointer;transition:.15s;font-weight:500;}
+.cat-list li:last-child{border-bottom:none;}
+.cat-list li:hover{color:var(--action);}
+.cat-count{background:var(--sky-pale);color:var(--text-lt);font-size:11px;padding:2px 8px;border-radius:10px;}
+
+.buyer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:48px;}
+.buyer-card{background:var(--white);border:1px solid var(--sky-tint);border-radius:12px;padding:24px;text-align:center;border-top:3px solid var(--action);}
+.buyer-icon{font-size:28px;margin-bottom:10px;}
+.buyer-card h4{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--indigo-dk);margin-bottom:6px;}
+.buyer-card p{font-size:12.5px;color:var(--text-lt);line-height:1.6;}
+
+.faq-item{border-bottom:1px solid var(--sky-tint);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 0;cursor:pointer;font-size:14.5px;font-weight:600;color:var(--text-md);gap:16px;}
+.faq-q:hover{color:var(--indigo);}
+.faq-tog{width:28px;height:28px;min-width:28px;border:1.5px solid var(--sky-mid);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--indigo);transition:.25s;}
+.faq-item.open .faq-tog{background:var(--action);color:var(--white);border-color:var(--action);transform:rotate(45deg);}
+.faq-a{display:none;padding:0 0 16px;font-size:13.5px;color:var(--text-lt);line-height:1.75;}
+.faq-item.open .faq-a{display:block;}
+
+.leg-wrap{max-width:800px;margin:0 auto;}
+.leg-wrap h1{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--indigo-dk);margin-bottom:10px;}
+.leg-wrap h2{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--indigo-dk);margin:28px 0 10px;}
+.leg-wrap p{font-size:14px;color:var(--text-lt);line-height:1.8;margin-bottom:12px;}
+.leg-wrap ul{padding-left:20px;margin-bottom:12px;}
+.leg-wrap li{font-size:14px;color:var(--text-lt);line-height:1.7;margin-bottom:6px;}
+
+.auth-wrap{min-height:60vh;background:var(--sky-pale);display:flex;align-items:center;padding:60px 0;}
+.auth-box{max-width:480px;margin:0 auto;background:var(--white);border:1px solid var(--sky-tint);border-radius:16px;padding:40px;box-shadow:var(--shadow-xl);}
+.auth-box h2{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;text-align:center;color:var(--indigo-dk);margin-bottom:6px;}
+.auth-box .sub-txt{text-align:center;color:var(--text-lt);font-size:13px;margin-bottom:26px;}
+
+/* ══ MARKETPLACE MODULE ══ */
+.prime-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:420px;text-align:center;padding:48px 24px;}
+.prime-gate-icon{font-size:56px;margin-bottom:20px;line-height:1;}
+.prime-gate h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--indigo-dk);margin-bottom:10px;}
+.prime-gate p{font-size:14px;color:var(--text-lt);line-height:1.75;max-width:440px;margin-bottom:28px;}
+.prime-gate-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+.prime-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#b8860b,var(--gold-lt));color:#3a2800;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:4px 12px;border-radius:20px;}
+.mkt-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:28px;}
+.mkt-filter-bar{background:var(--sky-pale);border-radius:14px;padding:20px 24px;margin-bottom:30px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:14px;align-items:end;}
+.mkt-card{background:var(--white);border-radius:14px;border:1px solid var(--sky-tint);overflow:hidden;transition:.3s;position:relative;}
+.mkt-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.mkt-card-img{width:100%;height:190px;object-fit:cover;display:block;background:var(--sky-pale);}
+.mkt-card-img-placeholder{width:100%;height:190px;background:linear-gradient(135deg,var(--sky-pale),var(--sky-tint));display:flex;align-items:center;justify-content:center;font-size:40px;color:var(--sky-mid);}
+.mkt-card-body{padding:16px 18px 12px;}
+.mkt-card-body h3{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--indigo-dk);margin-bottom:6px;line-height:1.3;}
+.mkt-card-meta{display:flex;gap:10px;font-size:12px;color:var(--text-lt);flex-wrap:wrap;margin-bottom:6px;}
+.mkt-price{font-size:14px;font-weight:700;color:var(--action);margin-top:4px;}
+.mkt-deal-badge{position:absolute;top:10px;left:10px;font-size:9.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:3px 10px;border-radius:20px;color:#fff;}
+.mkt-deal-sale{background:rgba(180,30,0,.85);}
+.mkt-deal-lease{background:rgba(30,110,50,.85);}
+.mkt-deal-jv{background:rgba(90,50,0,.85);}
+.mkt-deal-inv{background:rgba(20,50,130,.85);}
+.mkt-card-foot{display:flex;gap:8px;padding:10px 18px 16px;}
+.mkt-card-foot .btn-action,.mkt-card-foot .btn-outline{flex:1;text-align:center;padding:9px 12px;font-size:12.5px;}
+.mkt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(13,27,42,.72);z-index:2000;align-items:center;justify-content:center;padding:20px;}
+.modal-overlay.open{display:flex;}
+.modal-box{background:var(--white);border-radius:16px;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;box-shadow:0 24px 80px rgba(0,0,0,.35);}
+.modal-hdr{background:var(--indigo-dk);padding:22px 28px;border-radius:16px 16px 0 0;display:flex;justify-content:space-between;align-items:center;}
+.modal-hdr h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--white);margin:0;}
+.modal-close{background:none;border:none;color:rgba(255,255,255,.6);font-size:22px;cursor:pointer;line-height:1;padding:0 4px;transition:.2s;}
+.modal-close:hover{color:var(--white);}
+.modal-body{padding:28px;}
+.modal-body .fg{margin-bottom:14px;}
+.modal-body .fg label{display:block;font-size:10.5px;font-weight:700;color:var(--indigo);margin-bottom:5px;text-transform:uppercase;letter-spacing:.8px;}
+.modal-body .fg input,.modal-body .fg textarea,.modal-body .fg select{width:100%;padding:11px 14px;border:1.5px solid var(--sky-mid);border-radius:8px;font-family:'Nunito',sans-serif;font-size:14px;color:var(--text);background:var(--offwhite);transition:.2s;outline:none;}
+.modal-body .fg input:focus,.modal-body .fg textarea:focus,.modal-body .fg select:focus{border-color:var(--dodger);background:var(--white);box-shadow:0 0 0 3px rgba(52,152,219,.08);}
+.modal-body .fg textarea{height:100px;resize:vertical;}
+.modal-2col{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.modal-note{font-size:11.5px;color:var(--text-lt);background:var(--sky-pale);border-radius:8px;padding:10px 14px;margin-bottom:18px;line-height:1.6;border-left:3px solid var(--gold);}
+.modal-footer{display:flex;gap:10px;justify-content:flex-end;margin-top:8px;padding-top:4px;}
+.upload-area{border:2px dashed var(--sky-mid);border-radius:10px;padding:24px;text-align:center;cursor:pointer;transition:.2s;background:var(--offwhite);}
+.upload-area:hover{border-color:var(--indigo);background:var(--sky-pale);}
+.upload-area p{font-size:13px;color:var(--text-lt);margin:6px 0 0;}
+@media(max-width:900px){.mkt-filter-bar{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.mkt-filter-bar{grid-template-columns:1fr;}.modal-2col{grid-template-columns:1fr;}.prime-gate-btns{flex-direction:column;align-items:center;}}
+
+footer{background:var(--indigo-dk);}
+.ft-top{padding:56px 0 40px;border-bottom:1px solid rgba(255,255,255,.07);}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:40px;}
+.ft-brand{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--white);margin-bottom:6px;}
+.ft-brand span{color:var(--gold-lt);}
+.ft-sudin-meaning{font-size:12px;color:rgba(255,255,255,.35);letter-spacing:1px;margin-bottom:14px;font-style:italic;}
+.ft-about{font-size:13px;color:rgba(255,255,255,.45);line-height:1.7;margin-bottom:18px;}
+.ft-ci{display:flex;gap:8px;font-size:12px;color:rgba(255,255,255,.4);margin-bottom:8px;align-items:flex-start;line-height:1.5;}
+.ft-ci a{color:var(--gold-lt);text-decoration:none;}
+.ft-ci a:hover{text-decoration:underline;}
+.ft-col h4{font-size:10.5px;font-weight:700;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:2px;margin-bottom:14px;}
+.ft-links{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.ft-links a,.ft-links span{font-size:13px;color:rgba(255,255,255,.45);text-decoration:none;transition:.2s;font-weight:500;cursor:pointer;display:block;}
+.ft-links a:hover,.ft-links span:hover{color:var(--gold-lt);}
+.ft-bottom{padding:18px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;color:rgba(255,255,255,.28);}
+.ft-bottom a{color:rgba(255,255,255,.32);text-decoration:none;transition:.2s;}
+.ft-bottom a:hover{color:var(--gold-lt);}
+
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:999;background:#25D366;color:var(--white);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.55);transition:.2s;}
+.wa-float:hover{transform:scale(1.08);}
+.back-top{position:fixed;bottom:100px;right:28px;z-index:998;background:var(--indigo);color:var(--white);width:40px;height:40px;border-radius:50%;display:none;align-items:center;justify-content:center;font-size:18px;cursor:pointer;box-shadow:var(--shadow);transition:.2s;border:none;}
+.back-top.show{display:flex;}
+.back-top:hover{background:var(--indigo-dk);}
+.back-btn{display:inline-flex;align-items:center;gap:6px;color:var(--action);font-size:13px;text-decoration:none;margin-bottom:24px;cursor:pointer;background:none;border:none;font-family:'Nunito',sans-serif;font-weight:700;padding:0;}
+.back-btn:hover{text-decoration:underline;}
+
+@media(max-width:1024px){
+  .pillars-grid{grid-template-columns:1fr 1fr 1fr;}
+  .proc-grid{grid-template-columns:repeat(3,1fr);}
+  .proc-step:nth-child(3)::after{display:none;}
+}
+@media(max-width:900px){
+  .about-2col,.why-2col,.con-2col,.chair-2col,.det-2col{grid-template-columns:1fr;}
+  .img-badge{position:static;display:inline-flex;gap:12px;align-items:center;margin-top:16px;}
+  .why-img-border{display:none;}
+  .ft-grid{grid-template-columns:1fr 1fr;}
+  .vis-grid{grid-template-columns:1fr;}
+  .pm-grid{grid-template-columns:1fr 1fr;}
+  .buyer-grid{grid-template-columns:1fr 1fr;}
+  .pillars-grid{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .hamburger{display:flex;}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--white);flex-direction:column;padding:12px;box-shadow:var(--shadow-lg);gap:2px;z-index:999;}
+  .nav-links.open{display:flex;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.1);}
+  .proc-grid{grid-template-columns:1fr 1fr;}
+  .proc-step::after{display:none;}
+  .ft-grid{grid-template-columns:1fr;}
+  .frow{grid-template-columns:1fr;}
+  .svc-grid{grid-template-columns:1fr;}
+  .cli-grid{grid-template-columns:1fr;}
+  .buyer-grid{grid-template-columns:1fr 1fr;}
+  .pm-grid{grid-template-columns:1fr 1fr;}
+  section{padding:56px 0;}
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+.fu1{animation:fadeUp .6s ease both;}
+.fu2{animation:fadeUp .6s .15s ease both;}
+.fu3{animation:fadeUp .6s .28s ease both;}
+.fu4{animation:fadeUp .6s .40s ease both;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="tb">
+    <div class="tb-left">
+      <span>📞 <a href="tel:+919404260822">+91 9404260822</a></span>
+      <span class="tb-sep">|</span>
+      <span>✉️ <a href="/cdn-cgi/l/email-protection#1a73747c755a696f7e7374797574696f766e7b74796334797577"><span class="__cf_email__" data-cfemail="fa93949c95ba898f9e9394999594898f968e9b949983d4999597">[email&#160;protected]</span></a></span>
+      <span class="tb-sep">|</span>
+      <span>🏅 ISO 9001:2008 Certified</span>
+    </div>
+    <div class="tb-right">
+      <a href="#" class="tb-btn tb-login" onclick="showPage('page-login')">Login</a>
+      <a href="#" class="tb-btn tb-reg" onclick="showPage('page-register')">Register</a>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo" onclick="showPage('page-home');return false;">
+      <div class="logo-img-wrap">
+        <img src="data:image/png;base64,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" alt="Sudin Consultancy" class="logo-img">
+      </div>
+    </a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#" onclick="showPage('page-home');return false;" class="active" id="nav-home">Home</a></li>
+      <li><a href="#" onclick="showPage('page-about');return false;" id="nav-about">About Us</a></li>
+      <li><a href="#" onclick="showPage('page-services');return false;" id="nav-services">Services</a></li>
+      <li><a href="#" onclick="showPage('page-listings');return false;" id="nav-listings">Listings</a></li>
+      <li><a href="#" onclick="showPage('page-marketplace');return false;" id="nav-marketplace">Marketplace</a></li>
+      <li><a href="#" onclick="showPage('page-contact');return false;" id="nav-contact" class="nav-cta">Get In Touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div id="page-home" class="page active">
+
+  <div class="hero">
+
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/1.jpg" alt="Business Solutions">
+      </div>
+      <div class="hero-slide">
+        <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/2.jpg" alt="Sick Unit Rehabilitation">
+      </div>
+      <div class="hero-slide">
+        <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/3.jpg" alt="Business Solutions">
+      </div>
+      <div class="hero-slide">
+        <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/slider333.jpg" alt="Quality Services">
+      </div>
+    </div>
+
+    <div class="hero-textbox">
+      <h2 id="hero-slide-title">"The Maximum Benefit With Minimum Investment"</h2>
+      <p id="hero-slide-desc">Carrying out business with Intelligence, efficiency and integrity is the basic principle of our company.</p>
+    </div>
+
+    <button class="hero-arrow hero-prev" onclick="goSlide((hIdx-1+4)%4)">&#8249;</button>
+    <button class="hero-arrow hero-next" onclick="goSlide((hIdx+1)%4)">&#8250;</button>
+
+    <div class="hero-progress"><div class="hero-progress-bar" id="hero-progress-bar"></div></div>
+
+    <div class="hero-dots" id="hero-dots"></div>
+
+  </div>
+
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item"><span class="stat-num" data-target="35">0</span><span>+</span><div class="stat-lbl">Years Experience</div></div>
+      <div class="stat-item"><span class="stat-num" data-target="15">0</span><span>+</span><div class="stat-lbl">Happy Clients</div></div>
+      <div class="stat-item"><span class="stat-num" data-target="21">0</span><span>+</span><div class="stat-lbl">Active Listings</div></div>
+      <div class="stat-item"><span class="stat-num" data-target="7">0</span><span>+</span><div class="stat-lbl">Business Sectors</div></div>
+      <div class="stat-item"><span class="stat-num" data-target="450">0</span><span>+</span><div class="stat-lbl">Registered Buyers</div></div>
+    </div>
+  </div>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Three Decades of Industrial Excellence</h2>
+        <div class="gold-bar gold-bar-c"></div>
+        <p class="section-sub">From rehabilitating sick industrial units to engineering world-class sugar plants — Sudin Group delivers end-to-end business solutions across India and beyond.</p>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-card" onclick="showPage('page-listings')">
+          <div class="pillar-icon">🏭</div>
+          <h3>Industrial Marketplace</h3>
+          <p>Buy, sell or invest in running, sick, closed and NPA industrial plants across India. Sugar mills, factories and more — all in one place.</p>
+          <div class="pillar-link">Browse Listings →</div>
+        </div>
+        <div class="pillar-card" onclick="showPage('page-services')">
+          <div class="pillar-icon">⚙️</div>
+          <h3>Consultancy & Engineering</h3>
+          <p>End-to-end project engineering — design, fabrication, erection, commissioning. Specialists in sugar plant rehabilitation from 500 to 5000 TCD.</p>
+          <div class="pillar-link">Our Services →</div>
+        </div>
+        <div class="pillar-card" onclick="showPage('page-about')">
+          <div class="pillar-icon">🌱</div>
+          <h3>Group Ventures</h3>
+          <p>Sudin Group operates across real estate, agri-business, solar energy, import/export, education, publication and more through 9 companies.</p>
+          <div class="pillar-link">About Sudin Group →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--offwhite);">
+    <div class="container">
+      <div class="about-2col">
+        <div class="img-stack reveal-left">
+          <img src="http://www.sudinbusinesssolutions.com/website_style/images/content/demo-1.jpg"
+               alt="Sudin Consultancy" class="img-main"
+               onerror="this.style.background='var(--grey-lt)';this.style.display='block'">
+          <div class="img-badge">
+            <span class="n">35+</span>
+            <span class="t">Years in Industry</span>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="section-label">Who We Are</div>
+          <h2 class="section-title">India's Trusted Industrial Consultancy Since 1989</h2>
+          <div class="gold-bar"></div>
+          <div class="iso-tag">🏅 ISO 9001:2008 Certified · Founded 1989</div>
+          <p style="color:var(--text-lt);font-size:14px;line-height:1.85;margin-bottom:14px;">Sudin Business Solutions is one of the leading and trusted industrial consultancy firms in Jaysingpur, Maharashtra. Established in 1989 by Mr. Shahajirao Kale, we are a group of synergistic specialists and experts — primarily in sugar industries, with operations across seven sectors.</p>
+          <p style="color:var(--text-lt);font-size:14px;line-height:1.85;margin-bottom:18px;">Our motto is simple — <strong style="color:var(--indigo-dk)">"The Maximum Benefit With Minimum Investment."</strong> We carry out trading, design, fabrication, erection and commissioning of industrial plants — and we turn sick units into thriving businesses.</p>
+          <ul class="offer-list">
+            <li><div class="offer-check"></div><span>Sick unit rehabilitation — purchase, modify, and handover</span></li>
+            <li><div class="offer-check"></div><span>Sugar plant engineering — 500 TCD to 5000 TCD</span></li>
+            <li><div class="offer-check"></div><span>Real estate — Residential, Commercial, Industrial & Land</span></li>
+            <li><div class="offer-check"></div><span>International reach — projects in Maharashtra, Karnataka, Telangana & Vietnam</span></li>
+          </ul>
+          <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;">
+            <a href="#" class="btn-indigo" onclick="showPage('page-about')">Our Full Story</a>
+            <a href="#" class="btn-outline" onclick="showPage('page-contact')">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--sky-pale);">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Core Services</h2>
+        <div class="gold-bar"></div>
+        <p class="section-sub">Providing consultancy across sugar, spinning, ethanol, distillery, dairy and more — for over three decades.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-01.jpg" alt="Industries" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🏭</div><h3>Industries</h3><p>Sugar, Dairy, Chemicals, Food Processing, Agro, Oil, Cotton. We convert sick units into healthy, profitable businesses.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-02.jpg" alt="Energy" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">⚡</div><h3>Energy & Solar</h3><p>Committed to cleaner and smarter energy. We handle utility-scale solar energy projects for a sustainable India.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-03.jpg" alt="Agri Business" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🌾</div><h3>Agri Business</h3><p>From agri farms to food processing industries — we provide complete solutions as India's food industry grows.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-04.jpg" alt="Import Export" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🚢</div><h3>Import / Export</h3><p>Connecting global buyers and suppliers. Agro Commodities, Petrochemicals, Minerals, Renewable Energy and Pulses.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-05.jpg" alt="Education" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">📚</div><h3>Education</h3><p>End-to-end solutions for India's growing education sector. We support institutions at every stage of their growth.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-06.jpg" alt="Publication" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">📰</div><h3>Publication</h3><p>"Express Industry" — our weekly industrial newspaper. Magazines, books, directories and trade publications.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+        <div class="svc-card" onclick="showPage('page-services')">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-07.jpg" alt="Real Estate" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🏗️</div><h3>Real Estate</h3><p>Housing, retail, hospitality and commercial development. Sudin Developers operates across cities in India.</p><span class="svc-link">Learn More →</span></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="#" class="btn-indigo" onclick="showPage('page-services')">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-bg">
+    <div class="container">
+      <div class="why-2col">
+        <div class="why-img-wrap reveal-left">
+          <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider2.jpg" alt="Why Choose Sudin"
+               onerror="this.src='http://www.sudinbusinesssolutions.com/website_style/images/slides/1.jpg'">
+          <div class="why-img-border"></div>
+        </div>
+        <div class="why-text reveal-right">
+          <div class="section-label">Why Choose Us</div>
+          <h2 class="section-title">Built on 35 Years of Delivering Results</h2>
+          <div class="gold-bar"></div>
+          <p class="section-sub">"The maximum benefit with minimum investment." Carrying out business with intelligence, efficiency and integrity is our core principle.</p>
+          <ul class="why-list">
+            <li class="why-li"><div class="why-check"></div><div><div class="wt">Follow the 4P Principle</div><div class="wd">Proper Planning · Proper Purchasing · Proper Costing · Proper Marketing</div></div></li>
+            <li class="why-li"><div class="why-check"></div><div><div class="wt">Follow the 4M Principle</div><div class="wd">Man · Machine · Money · Management — always our foundation</div></div></li>
+            <li class="why-li"><div class="why-check"></div><div><div class="wt">Sick Unit Specialists</div><div class="wd">We purchase sick units, modify and hand over to new working parties — across all industries</div></div></li>
+            <li class="why-li"><div class="why-check"></div><div><div class="wt">ISO 9001:2008 Certified</div><div class="wd">Quality management systems that guarantee excellence at every stage</div></div></li>
+            <li class="why-li"><div class="why-check"></div><div><div class="wt">Global Reach</div><div class="wd">Projects across Maharashtra, Karnataka, Telangana and internationally including Vietnam</div></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proc-bg">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Our Process</div>
+        <h2 class="section-title">How We Work</h2>
+        <div class="gold-bar gold-bar-c"></div>
+        <p class="section-sub">For Green Field Projects, Sugar Plants, Sugar Refineries, Co-gen Plants, Distilleries and Ethanol Plants.</p>
+      </div>
+      <div class="proc-grid">
+        <div class="proc-step"><div class="proc-num">1</div><h4>Design & Establish</h4><p>Detailed project design and establishing requirements</p></div>
+        <div class="proc-step"><div class="proc-num">2</div><h4>Project Report</h4><p>Preparation of Detailed Project Report</p></div>
+        <div class="proc-step"><div class="proc-num">3</div><h4>Engineering</h4><p>Project Engineering & Management</p></div>
+        <div class="proc-step"><div class="proc-num">4</div><h4>Modernize</h4><p>Expansion, Modernization & Rehabilitation</p></div>
+        <div class="proc-step"><div class="proc-num">5</div><h4>Automate</h4><p>Full Plant Automation for efficiency</p></div>
+        <div class="proc-step"><div class="proc-num">6</div><h4>O&M</h4><p>Operation and Maintenance Assignments</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;margin-bottom:32px;">
+        <div>
+          <div class="section-label">Marketplace</div>
+          <h2 class="section-title">Featured Businesses For Sale</h2>
+          <div class="gold-bar"></div>
+        </div>
+        <a href="#" class="btn-action" onclick="showPage('page-listings')">View All Listings →</a>
+      </div>
+      <div class="lst-grid" id="featured-listings"></div>
+    </div>
+  </section>
+
+  <section style="background:var(--offwhite);">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Our Track Record</div>
+        <h2 class="section-title">Clients Who Trusted Us</h2>
+        <div class="gold-bar gold-bar-c"></div>
+        <p class="section-sub">Projects executed across Maharashtra, Karnataka, Telangana and internationally — since 1989.</p>
+      </div>
+      <div class="cli-grid" id="clients-home"></div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="cta-eyebrow">Let's Start Your Business's Good Day</div>
+        <h2 class="cta-title">Have a Sick Unit? Let's Turn It Around.</h2>
+        <p class="cta-sub">35+ years of experience. Proven methods. Trusted by businesses across India and Vietnam.</p>
+        <div class="cta-btns">
+          <a href="https://wa.me/919404260822?text=Hello, I need help with my industrial unit." class="btn-wa" target="_blank">💬 WhatsApp Us</a>
+          <a href="tel:+919404260822" class="btn-call">📞 Call +91 9404260822</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div id="page-about" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>About Sudin Group</h1>
+      <p class="pg-hdr-sub">35 years of creating good days for Indian industry</p>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › About Us</div>
+    </div>
+  </div>
+
+  <div class="asl" id="about-slides">
+    <div class="asl-slide active"><img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider1.jpg" alt=""><div class="asl-cap">We are providing business solutions to sick units and running units of any industry type.</div></div>
+    <div class="asl-slide"><img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider2.jpg" alt=""><div class="asl-cap">We provided consultancy in sugar, spinning, ethanol, distillery and dairy for 35+ years.</div></div>
+    <div class="asl-slide"><img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider3.jpg" alt=""><div class="asl-cap">Sudin is a group of synergistic and symbiotic specialists and experts in sugar industries.</div></div>
+    <div class="asl-slide"><img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider4.jpg" alt=""><div class="asl-cap">We work in real estate — residential, commercial, industrial and land properties.</div></div>
+    <div class="asl-slide"><img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider5.jpg" alt=""><div class="asl-cap">Import/Export — Agro Commodities, Petrochemicals, Petroleum, Minerals, Renewable Energy, Pulses.</div></div>
+  </div>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="about-2col">
+        <div>
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Leading & Trusted Consultancy in Jaysingpur</h2>
+          <div class="gold-bar"></div>
+          <div class="iso-tag">🏅 ISO 9001:2008 Certified · Founded 1989</div>
+          <p style="color:var(--text-lt);font-size:14px;line-height:1.85;margin-bottom:14px;">It is our pleasure to introduce ourselves as one of the leading and trusted consultancy firms in Jaysingpur, Maharashtra. Sudin is a group of synergistic and symbiotic specialists and experts in sugar. We provide knowledge, technology, tools and customized solutions to clients to enable them to achieve a competitive edge.</p>
+          <p style="color:var(--text-lt);font-size:14px;line-height:1.85;margin-bottom:20px;">In the last 35 years we have carried out trading jobs of steel and machinery, design, fabrication, erection and commissioning of sugar plants. We have provided business solutions to sick sugar units and running sugar units across India and internationally.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div style="background:var(--sky-pale);padding:14px 16px;border-radius:10px;border-left:3px solid var(--action);"><h4 style="font-size:13px;font-weight:700;color:var(--indigo-dk);margin-bottom:5px;">Sick Business Solutions</h4><p style="font-size:12px;color:var(--text-lt);line-height:1.6;">Purchase, modify and hand over sick units to working parties.</p></div>
+            <div style="background:var(--sky-pale);padding:14px 16px;border-radius:10px;border-left:3px solid var(--action);"><h4 style="font-size:13px;font-weight:700;color:var(--indigo-dk);margin-bottom:5px;">Real Estate</h4><p style="font-size:12px;color:var(--text-lt);line-height:1.6;">Residential, Commercial, Industrial and Land development.</p></div>
+            <div style="background:var(--sky-pale);padding:14px 16px;border-radius:10px;border-left:3px solid var(--action);"><h4 style="font-size:13px;font-weight:700;color:var(--indigo-dk);margin-bottom:5px;">Sugar Engineering</h4><p style="font-size:12px;color:var(--text-lt);line-height:1.6;">500 TCD to 5000 TCD sugar plant design, fabrication and erection.</p></div>
+            <div style="background:var(--sky-pale);padding:14px 16px;border-radius:10px;border-left:3px solid var(--action);"><h4 style="font-size:13px;font-weight:700;color:var(--indigo-dk);margin-bottom:5px;">Import / Export</h4><p style="font-size:12px;color:var(--text-lt);line-height:1.6;">Agro Commodities, Petrochemicals, Petroleum, Minerals, Pulses.</p></div>
+          </div>
+        </div>
+        <div class="img-stack reveal-right">
+          <img src="http://www.sudinbusinesssolutions.com/website_style/images/slides/aboutus/slider1.jpg" alt="About Sudin" class="img-main" onerror="this.style.background='var(--grey-lt)'">
+          <div class="img-badge"><span class="n">1989</span><span class="t">Established</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--offwhite);">
+    <div class="container">
+      <div class="center-head reveal" style="margin-bottom:40px;">
+        <div class="section-label">Leadership</div>
+        <h2 class="section-title">Chairman's Desk</h2>
+        <div class="gold-bar gold-bar-c"></div>
+      </div>
+      <div class="chair-2col">
+        <div class="chair-card reveal-left">
+          <div class="chair-imgwrap">
+            <img src="http://www.sudinbusinesssolutions.com/website_style/images/chairman.jpg" alt="Mr. Shahajirao Kale"
+                 onerror="this.style.background='var(--sky-tint)';this.style.height='200px'">
+            <div class="chair-overlay">
+              <div class="chair-name">Mr. Shahajirao Kale</div>
+              <div class="chair-role">Chairman & Founder</div>
+            </div>
+          </div>
+          <div class="chair-details">
+            <div class="chair-cr">📞 <a href="tel:+919921174379">+91 9921174379</a></div>
+            <div class="chair-cr">📞 <a href="tel:+919404260822">+91 9404260822</a></div>
+            <div class="chair-cr">📠 +91 2322 229122</div>
+            <div class="chair-cr">✉️ <a href="/cdn-cgi/l/email-protection#7102191019101b1803101e31020415181f121e1f02041d05101f12085f121e1c"><span class="__cf_email__" data-cfemail="6f1c070e070e05061d0e002f1c1a0b06010c00011c1a031b0e010c16410c0002">[email&#160;protected]</span></a></div>
+          </div>
+        </div>
+        <div class="chair-content reveal-right">
+          <p>SUDIN Group is an ISO 9001:2008 Certified Company. Our motto is to give, "the maximum benefit with minimum investment." Carrying out business with Intelligence, efficiency and integrity is the basic principle of our company. This is a well-established company in India, providing a solution about every problem with sick industry.</p>
+          <p>Sudin Group has been established in <strong>1989 by Mr. Shahajirao Kale</strong>, Chairman of the Company, who has 35+ years of experience in the sugar industry. The company is registered as a supplier of old and new machineries, turn key projects drawing, designing, maintenance, fabrication and erection works.</p>
+          <p>This group has a bright history from 1950. <strong>Late Shri. Ganpatrao Dadajirao Kale</strong>, grandfather of Mr. Shahajirao Kale, worked in a sugar mill as labour advisor and in the manufacturing department from 1950 to 1978. He dedicated his life to political, educational and social fields from 1978 to 1995.</p>
+          <p>The father of Mr. Shahajirao, <strong>Late Dinkarrao Ganpatrao Kale</strong>, worked in the manufacturing department of sugar industries from 1962 in various sugar factories in Maharashtra and Karnataka up to 2010. He wrote a book on the proper process of sugar production. This rich family legacy inspired Mr. Shahajirao Kale to build Sudin Group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--sky-pale);">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Vision & Values</div>
+        <h2 class="section-title">Our Guiding Principles</h2>
+        <div class="gold-bar gold-bar-c"></div>
+        <p class="section-sub">Management has always followed these frameworks to deliver maximum value to every client.</p>
+      </div>
+      <div class="vis-grid" style="margin-bottom:40px;">
+        <div class="vis-card"><div class="vis-icon">📊</div><h3>Advanced Analytics</h3><p>Management follows the 4P Act — Proper Planning, Purchasing, Costing and Marketing. We extract value from analytics and provide well-defined processes with clear business strategy.</p></div>
+        <div class="vis-card"><div class="vis-icon">💡</div><h3>Leadership Thought</h3><p>A team of experienced technocrats actively involved in company management to provide quality service as a goal. Trusted sources who inspire with innovative ideas and turn them into reality.</p></div>
+        <div class="vis-card"><div class="vis-icon">📈</div><h3>Growth Strategy</h3><p>Following the 4M Act — Man, Machine, Money, Management — there will never be a sick unit. To be one of the most preferred management consultants by all businesses in India.</p></div>
+        <div class="vis-card"><div class="vis-icon">⏱️</div><h3>Savings Time & Money</h3><p>Our firm works successfully through fully experienced staff in co-operation across industries for 35+ years. We sort out problems of sick units within minimum period of time and cost.</p></div>
+      </div>
+      <div class="center-head reveal"><h3 style="font-family:'Playfair Display',serif;font-size:22px;color:var(--indigo-dk);margin-bottom:8px;">The 4M Framework</h3><p style="color:var(--text-lt);font-size:13.5px;">Always kept in mind at the time of working with machinery</p></div>
+      <div class="pm-grid" style="margin-bottom:40px;">
+        <div class="pm-card"><div class="pm-letter">M</div><div class="pm-word">Man</div><div class="pm-desc">Right people, right roles</div></div>
+        <div class="pm-card"><div class="pm-letter">M</div><div class="pm-word">Machine</div><div class="pm-desc">Best equipment, best output</div></div>
+        <div class="pm-card"><div class="pm-letter">M</div><div class="pm-word">Money</div><div class="pm-desc">Optimum investment always</div></div>
+        <div class="pm-card"><div class="pm-letter">M</div><div class="pm-word">Management</div><div class="pm-desc">Strong leadership throughout</div></div>
+      </div>
+      <div class="center-head reveal"><h3 style="font-family:'Playfair Display',serif;font-size:22px;color:var(--indigo-dk);margin-bottom:8px;">The 4P Framework</h3><p style="color:var(--text-lt);font-size:13.5px;">Core principles of every business engagement</p></div>
+      <div class="pm-grid">
+        <div class="pm-card" style="background:var(--action-dk);border-bottom-color:var(--gold);"><div class="pm-letter">P</div><div class="pm-word">Planning</div><div class="pm-desc">Proper planning always</div></div>
+        <div class="pm-card" style="background:var(--action-dk);border-bottom-color:var(--gold);"><div class="pm-letter">P</div><div class="pm-word">Purchasing</div><div class="pm-desc">Proper purchasing decisions</div></div>
+        <div class="pm-card" style="background:var(--action-dk);border-bottom-color:var(--gold);"><div class="pm-letter">P</div><div class="pm-word">Costing</div><div class="pm-desc">Proper cost management</div></div>
+        <div class="pm-card" style="background:var(--action-dk);border-bottom-color:var(--gold);"><div class="pm-letter">P</div><div class="pm-word">Marketing</div><div class="pm-desc">Proper market strategy</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label">Sudin Group</div>
+        <h2 class="section-title">Companies Under Sudin Group</h2>
+        <div class="gold-bar"></div>
+      </div>
+      <div class="comp-grid">
+        <div class="comp-pill"><h4>Sudin Consultancy</h4><p>All types of engineering services & import/export</p></div>
+        <div class="comp-pill"><h4>SPMC India Ltd.</h4><p>Sudin Project Management Consultancy — Engineering, Energy, Agriculture, Real Estate</p></div>
+        <div class="comp-pill"><h4>Sudin Agro India Pvt. Ltd.</h4><p>Agriculture sector operations and solutions</p></div>
+        <div class="comp-pill"><h4>Sudin Developers</h4><p>Industrial, residential and commercial construction. Land development.</p></div>
+        <div class="comp-pill"><h4>Vishwa Associates</h4><p>Old machinery sale & purchase in engineering industries</p></div>
+        <div class="comp-pill"><h4>Express Industry</h4><p>Weekly industrial newspaper — focus on industrial news</p></div>
+        <div class="comp-pill"><h4>Kai. Dinkarrao Kale Public Library</h4><p>Library for public — all types of readable books and Educare Academy</p></div>
+        <div class="comp-pill"><h4>Krushi Vidhayan Mandal</h4><p>Proposed goat farm, poultry firm & seed plantation</p></div>
+        <div class="comp-pill"><h4>Shahajirao Kale Sevabhavi Sanstha</h4><p>Proposed women hostel. Bachat gat scheme for divorcee and poor widows.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section style="background:var(--offwhite);">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Our Track Record</div>
+        <h2 class="section-title">35 Years of Client Success</h2>
+        <div class="gold-bar gold-bar-c"></div>
+      </div>
+      <div class="cli-grid" id="clients-about"></div>
+    </div>
+  </section>
+
+</div><!-- /about -->
+
+<div id="page-services" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>Our Services</h1>
+      <p class="pg-hdr-sub">From Sick Units to Success Stories</p>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Services</div>
+    </div>
+  </div>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="reveal" style="max-width:760px;">
+        <div class="section-label">What We Provide</div>
+        <h2 class="section-title">WE HELP YOU GROW YOUR BUSINESS</h2>
+        <div class="gold-bar"></div>
+        <p style="color:var(--text-lt);font-size:14.5px;line-height:1.85;margin-bottom:14px;">We provide consultancy to Sugar, Spinning, Ethanol, Distillery and Dairy units. In the last 35 years we have carried out trading jobs of steel and machinery, design, fabrication, erection and commissioning of sugar plants.</p>
+        <p style="color:var(--text-lt);font-size:14.5px;line-height:1.85;">SUDIN Consultancy is an ISO 9001:2008 Certified Company. Poor management, lack of integrity, inadequate quality control, poor labour relations, lack of market planning and faulty costing are responsible for industries becoming sick units. <strong style="color:var(--indigo-dk);">Sudin Consultancy has taken the main role for these industries</strong> — helping solve these difficulties, purchasing/leasing sick units, modifying them and handing over to working parties.</p>
+      </div>
+      <div class="svc-grid" style="margin-top:50px;">
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-01.jpg" alt="Industries" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🏭</div><h3>Industries</h3><p>These industries are classified on their specialties. We deal with Sugar, Dairy, Chemicals, Food Processing, Agro Projects, Oil Industry, Cotton Industry and more. We convert sick units into healthy units and sort out every problem.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-02.jpg" alt="Energy" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">⚡</div><h3>Energy</h3><p>Sudin Consultancy is committed to changing the country's current energy portfolio by delivering cleaner and smarter energy choices. We have utility-scale solar energy projects across India.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-03.jpg" alt="Agri Business" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🌾</div><h3>Agri Business</h3><p>The Indian food industry is poised for huge growth, increasing its contribution to world food trade every year due to its immense potential for value addition in food processing. Sudin Consultancy deals in agri farms, industries and more.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-04.jpg" alt="Import Export" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🚢</div><h3>Import / Export</h3><p>Sudin Consultancy has experience in connecting global buyers and suppliers. We provide import/export services so buyers and suppliers can source quality products and deal with trustworthy companies worldwide.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-05.jpg" alt="Education" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">📚</div><h3>Education</h3><p>India's education sector offers a great opportunity to grow your business. Our wide range of services provides an end-to-end solution to all your needs in the Education sector — from planning to execution.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-06.jpg" alt="Publication" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">📰</div><h3>Publication</h3><p>SMPL Publication produces magazines, books, newspapers and directories. "Express Industry" is our weekly newspaper — specially focused on industrial news serving the trade and manufacturing sectors.</p></div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img-wrap"><img src="http://www.sudinbusinesssolutions.com/website_style/images/service-07.jpg" alt="Real Estate" class="svc-img" onerror="this.style.background='var(--grey-lt)'"></div>
+          <div class="svc-body"><div class="svc-icon">🏗️</div><h3>Developers</h3><p>The real estate sector comprises four sub-sectors — housing, retail, hospitality and commercial. The growth of this sector is well complemented by the growth of corporate demand. Sudin Developers operates across India.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proc-bg">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Our Approach</div>
+        <h2 class="section-title">How We Work</h2>
+        <div class="gold-bar gold-bar-c"></div>
+        <p class="section-sub">For Green Field Projects, Sugar Plants, Sugar Refineries, Co-gen Plants, Distilleries and Ethanol Plants.</p>
+      </div>
+      <div class="proc-grid">
+        <div class="proc-step"><div class="proc-num">1</div><h4>Design & Establish</h4><p>Detailed project design and establishing requirements</p></div>
+        <div class="proc-step"><div class="proc-num">2</div><h4>Project Report</h4><p>Preparation of Detailed Project Report</p></div>
+        <div class="proc-step"><div class="proc-num">3</div><h4>Engineering</h4><p>Project Engineering & Management</p></div>
+        <div class="proc-step"><div class="proc-num">4</div><h4>Modernize</h4><p>Expansion, Modernization & Rehabilitation</p></div>
+        <div class="proc-step"><div class="proc-num">5</div><h4>Automate</h4><p>Full Plant Automation for efficiency</p></div>
+        <div class="proc-step"><div class="proc-num">6</div><h4>O&M</h4><p>Operation and Maintenance Assignments</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="cta-eyebrow">Every Great Project Starts With a Conversation</div>
+        <h2 class="cta-title">Ready to Transform Your Business?</h2>
+        <p class="cta-sub">Talk to our experts today. No obligation — just clarity.</p>
+        <div class="cta-btns">
+          <a href="https://wa.me/919404260822" class="btn-wa" target="_blank">💬 WhatsApp Us</a>
+          <a href="#" class="btn-call" onclick="showPage('page-contact')">📋 Send an Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /services -->
+
+<div id="page-listings" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>Businesses For Sale</h1>
+      <p class="pg-hdr-sub">Buy, Sell or Invest — Running · Sick · Closed · NPA Industrial Plants</p>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Listings</div>
+    </div>
+  </div>
+
+  <section style="background:var(--white);">
+    <div class="container">
+      <div style="background:var(--sky-pale);border-radius:14px;padding:24px;margin-bottom:36px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:14px;align-items:end;" class="reveal">
+        <div class="fg" style="margin:0;"><label>Search Listings</label><input type="text" id="search-input" placeholder="e.g. Sugar Plant, Karnataka..." oninput="filterListings()"></div>
+        <div class="fg" style="margin:0;"><label>Industry</label>
+          <select id="filter-industry" onchange="filterListings()">
+            <option value="">All Industries</option>
+            <option>Sugar Plant</option><option>Manufacturing</option><option>Agriculture</option><option>Business Services</option><option>Education</option><option>Construction & Real Estate</option>
+          </select>
+        </div>
+        <div class="fg" style="margin:0;"><label>Location</label>
+          <select id="filter-location" onchange="filterListings()">
+            <option value="">All Locations</option>
+            <option>Karnataka</option><option>Maharashtra</option><option>Telangana</option><option>Andaman & Nicobar</option><option>India</option>
+          </select>
+        </div>
+        <button class="btn-action" onclick="clearFilters()" style="padding:11px 20px;font-size:13px;">Clear</button>
+      </div>
+      <div class="f-row">
+        <div class="f-tab active" onclick="filterTab(this,'')">All</div>
+        <div class="f-tab" onclick="filterTab(this,'Sugar Plant')">Sugar Plant</div>
+        <div class="f-tab" onclick="filterTab(this,'Manufacturing')">Manufacturing</div>
+        <div class="f-tab" onclick="filterTab(this,'Agriculture')">Agriculture</div>
+        <div class="f-tab" onclick="filterTab(this,'Business Services')">Business Services</div>
+        <div class="f-tab" onclick="filterTab(this,'Education')">Education</div>
+        <div class="f-tab" onclick="filterTab(this,'Construction & Real Estate')">Construction & Real Estate</div>
+      </div>
+      <div class="lst-grid" id="all-listings"></div>
+    </div>
+  </section>
+
+  <!-- Buyers CTA -->
+  <div style="background:var(--indigo-dk);padding:60px 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;" class="reveal">
+        <div>
+          <div class="section-label" style="color:var(--gold-lt);">Are You a Buyer or Investor?</div>
+          <h2 style="font-family:'Playfair Display',serif;font-size:32px;color:var(--white);margin-bottom:12px;">Looking to Invest in Industry?</h2>
+          <div class="gold-bar"></div>
+          <p style="color:rgba(255,255,255,.6);font-size:14px;line-height:1.8;">Register your interest and we'll connect you with the right opportunity. Over 450 buyers and investors already trust Sudin Business Solutions.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:28px;">
+          <div class="fg"><label style="color:rgba(255,255,255,.6);">Your Name</label><input type="text" placeholder="Full Name"></div>
+          <div class="fg"><label style="color:rgba(255,255,255,.6);">Phone Number</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+          <div class="fg"><label style="color:rgba(255,255,255,.6);">Industry Interest</label>
+            <select><option>Sugar Plant</option><option>Manufacturing</option><option>Agriculture</option><option>Real Estate</option><option>Other</option></select>
+          </div>
+          <div class="fg"><label style="color:rgba(255,255,255,.6);">Investment Budget</label>
+            <select><option>Below ₹50 Lakhs</option><option>₹50L – ₹2 Cr</option><option>₹2 Cr – ₹10 Cr</option><option>Above ₹10 Cr</option></select>
+          </div>
+          <button class="btn-action" style="width:100%;">Register Interest</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /listings -->
+
+<div id="page-listing-detail" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>Listing Details</h1>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › <a href="#" onclick="showPage('page-listings')">Listings</a> › Detail</div>
+    </div>
+  </div>
+  <section style="background:var(--white);">
+    <div class="container">
+      <button class="back-btn" onclick="showPage('page-listings')">← Back to All Listings</button>
+      <div class="det-2col" id="listing-detail-content"></div>
+      <div style="margin-top:48px;">
+        <div class="section-label">More Listings</div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--indigo-dk);margin-bottom:24px;">You Might Also Be Interested In</h3>
+        <div class="lst-grid" id="related-listings"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MARKETPLACE PAGE
+══════════════════════════════════════════ -->
+<div id="page-marketplace" class="page">
+
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h1>Industrial Marketplace <span class="prime-badge" style="vertical-align:middle;margin-left:8px;">⭐ Prime</span></h1>
+          <p class="pg-hdr-sub">Buy &amp; Sell Industrial Plants, Machinery &amp; Sick Units</p>
+          <div class="breadcrumb"><a href="#" onclick="showPage('page-home');return false;">Home</a> › Marketplace</div>
+        </div>
+        <div id="mkt-hdr-cta" style="margin-top:8px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prime Gate (shown based on auth state) -->
+  <section style="background:var(--white);" id="mkt-gate-section">
+    <div class="container">
+      <div id="mkt-gate"></div>
+    </div>
+  </section>
+
+  <!-- Marketplace Content (shown only to Prime users) -->
+  <section style="background:var(--offwhite);display:none;" id="mkt-content-section">
+    <div class="container">
+
+      <!-- SELL tab + BUY tab toggle -->
+      <div style="display:flex;gap:0;border-bottom:2px solid var(--sky-tint);margin-bottom:32px;overflow-x:auto;">
+        <button class="ow-tab active" id="mkt-tab-buy" onclick="mktTab('buy')" style="padding:13px 28px;font-size:13.5px;font-weight:700;color:var(--text-lt);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;transition:.2s;background:none;border-top:none;border-left:none;border-right:none;font-family:'Nunito',sans-serif;">🔍 &nbsp;Browse &amp; Buy</button>
+        <button class="ow-tab" id="mkt-tab-sell" onclick="mktTab('sell')" style="padding:13px 28px;font-size:13.5px;font-weight:700;color:var(--text-lt);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;transition:.2s;background:none;border-top:none;border-left:none;border-right:none;font-family:'Nunito',sans-serif;">📢 &nbsp;Sell / Post Listing</button>
+      </div>
+
+      <!-- BUY: Browse Listings -->
+      <div id="mkt-buy-section">
+        <div class="mkt-header">
+          <div>
+            <div class="section-label">Active Listings</div>
+            <h2 class="section-title" style="margin:0;">Industrial Assets For Sale</h2>
+          </div>
+          <button class="btn-action" onclick="openMktModal()" style="font-size:13px;padding:11px 22px;">+ Post Your Listing</button>
+        </div>
+
+        <!-- Filters -->
+        <div class="mkt-filter-bar">
+          <div class="fg" style="margin:0;"><label>Industry</label>
+            <select id="mkt-f-industry" onchange="mktFilter()">
+              <option value="">All Industries</option>
+              <option>Sugar Plant</option><option>Manufacturing</option><option>Textile</option><option>Dairy</option><option>Chemical</option><option>Agriculture</option><option>Real Estate</option>
+            </select>
+          </div>
+          <div class="fg" style="margin:0;"><label>Location</label>
+            <select id="mkt-f-location" onchange="mktFilter()">
+              <option value="">All Locations</option>
+              <option>Maharashtra</option><option>Karnataka</option><option>Telangana</option><option>Gujarat</option><option>Rajasthan</option><option>India</option>
+            </select>
+          </div>
+          <div class="fg" style="margin:0;"><label>Deal Type</label>
+            <select id="mkt-f-deal" onchange="mktFilter()">
+              <option value="">All Types</option>
+              <option>Entire Sale</option><option>Asset Sale</option><option>Lease</option><option>Joint Venture</option><option>Investment</option>
+            </select>
+          </div>
+          <div class="fg" style="margin:0;"><label>Price Range</label>
+            <select id="mkt-f-price" onchange="mktFilter()">
+              <option value="">Any Price</option>
+              <option value="0-50">Below ₹50 Lakhs</option>
+              <option value="50-200">₹50L – ₹2 Crore</option>
+              <option value="200-1000">₹2 Cr – ₹10 Crore</option>
+              <option value="1000+">Above ₹10 Crore</option>
+            </select>
+          </div>
+          <button class="btn-action" onclick="mktClearFilters()" style="padding:11px 20px;font-size:13px;">Clear</button>
+        </div>
+
+        <div class="mkt-grid" id="mkt-grid"></div>
+      </div>
+
+      <!-- SELL: Post a listing info -->
+      <div id="mkt-sell-section" style="display:none;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;" class="reveal">
+          <div>
+            <div class="section-label">List Your Asset</div>
+            <h2 class="section-title">Reach 450+ Verified Buyers</h2>
+            <div class="gold-bar"></div>
+            <p style="font-size:14px;color:var(--text-lt);line-height:1.85;margin-bottom:20px;">Post your industrial plant, sick unit, or machinery on India's most trusted industrial marketplace. Every listing is verified by Sudin Consultancy before going live.</p>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;">
+              <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-md);"><div style="width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--sky-pale);border:2px solid var(--true);display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;font-size:10px;font-weight:700;color:var(--indigo);">✓</div>Listing verified &amp; published within 24 hours</li>
+              <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-md);"><div style="width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--sky-pale);border:2px solid var(--true);display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;font-size:10px;font-weight:700;color:var(--indigo);">✓</div>Matched automatically with active buyer requirements</li>
+              <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-md);"><div style="width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--sky-pale);border:2px solid var(--true);display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;font-size:10px;font-weight:700;color:var(--indigo);">✓</div>WhatsApp &amp; phone enquiries routed directly to you</li>
+              <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-md);"><div style="width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--sky-pale);border:2px solid var(--true);display:flex;align-items:center;justify-content:center;margin-top:1px;flex-shrink:0;font-size:10px;font-weight:700;color:var(--indigo);">✓</div>Consultancy support available throughout the deal</li>
+            </ul>
+            <button class="btn-action" onclick="openMktModal()" style="padding:13px 32px;font-size:14px;">Post Your Listing Now →</button>
+          </div>
+          <div style="background:var(--white);border:1px solid var(--sky-tint);border-radius:16px;padding:32px;box-shadow:var(--shadow);">
+            <div style="text-align:center;margin-bottom:24px;">
+              <div class="prime-badge" style="font-size:11px;padding:5px 16px;">⭐ Prime Members Only</div>
+              <p style="font-size:13px;color:var(--text-lt);margin-top:10px;">Your listing is protected and visible only to verified buyers.</p>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+              <div style="background:var(--sky-pale);border-radius:10px;padding:18px;text-align:center;border-top:3px solid var(--indigo);">
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--indigo);">450+</div>
+                <div style="font-size:11px;color:var(--text-lt);text-transform:uppercase;letter-spacing:1px;margin-top:4px;">Active Buyers</div>
+              </div>
+              <div style="background:var(--sky-pale);border-radius:10px;padding:18px;text-align:center;border-top:3px solid var(--action);">
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--action);">24h</div>
+                <div style="font-size:11px;color:var(--text-lt);text-transform:uppercase;letter-spacing:1px;margin-top:4px;">Review Time</div>
+              </div>
+              <div style="background:var(--sky-pale);border-radius:10px;padding:18px;text-align:center;border-top:3px solid var(--gold);">
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--gold);">₹0</div>
+                <div style="font-size:11px;color:var(--text-lt);text-transform:uppercase;letter-spacing:1px;margin-top:4px;">Listing Fee</div>
+              </div>
+              <div style="background:var(--sky-pale);border-radius:10px;padding:18px;text-align:center;border-top:3px solid var(--true);">
+                <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--true);">35+</div>
+                <div style="font-size:11px;color:var(--text-lt);text-transform:uppercase;letter-spacing:1px;margin-top:4px;">Years Trust</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div><!-- /page-marketplace -->
+
+<!-- ══ POST LISTING MODAL ══ -->
+<div class="modal-overlay" id="mkt-post-modal" onclick="if(event.target===this)closeMktModal()">
+  <div class="modal-box">
+    <div class="modal-hdr">
+      <h3>Post Your Listing</h3>
+      <button class="modal-close" onclick="closeMktModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-note">📋 Your listing will be reviewed by our team and published within 24 hours. All information is kept confidential until you choose to share it.</p>
+      <div class="modal-2col">
+        <div class="fg"><label>Industry Type *</label>
+          <select id="ml-industry">
+            <option value="">Select Industry</option>
+            <option>Sugar Plant</option><option>Manufacturing</option><option>Textile</option><option>Dairy</option><option>Chemical</option><option>Agriculture</option><option>Real Estate</option><option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Deal Type *</label>
+          <select id="ml-deal">
+            <option value="">Select Type</option>
+            <option>Entire Sale</option><option>Asset Sale</option><option>Lease / Rent</option><option>Joint Venture</option><option>Investment / Equity</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg"><label>Listing Title *</label>
+        <input type="text" id="ml-title" placeholder="e.g. 2500 TCD Running Sugar Plant, Karnataka">
+      </div>
+      <div class="modal-2col">
+        <div class="fg"><label>Location (State) *</label>
+          <select id="ml-location">
+            <option value="">Select State</option>
+            <option>Maharashtra</option><option>Karnataka</option><option>Telangana</option><option>Gujarat</option><option>Rajasthan</option><option>Andhra Pradesh</option><option>Uttar Pradesh</option><option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Asking Price (₹)</label>
+          <input type="text" id="ml-price" placeholder="e.g. 8 Crore or On Request">
+        </div>
+      </div>
+      <div class="fg"><label>Description *</label>
+        <textarea id="ml-desc" placeholder="Describe the asset — condition, year established, key equipment, reason for sale, land area, utilities available..."></textarea>
+      </div>
+      <div class="fg">
+        <label>Upload Images</label>
+        <div class="upload-area" onclick="document.getElementById('ml-imgs').click()">
+          <div style="font-size:32px;">📸</div>
+          <p>Click to upload photos (up to 8 images)<br><span style="font-size:11px;">JPG, PNG — max 5MB each</span></p>
+          <input type="file" id="ml-imgs" multiple accept="image/*" style="display:none;" onchange="previewImgs(this)">
+        </div>
+        <div id="ml-img-preview" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;"></div>
+      </div>
+      <div class="modal-2col">
+        <div class="fg"><label>Your Name *</label><input type="text" id="ml-name" placeholder="Full Name"></div>
+        <div class="fg"><label>Phone / WhatsApp *</label><input type="tel" id="ml-phone" placeholder="+91 XXXXXXXXXX"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline" onclick="closeMktModal()" style="padding:11px 22px;font-size:13px;">Cancel</button>
+        <button class="btn-action" onclick="submitMktListing()" style="padding:11px 28px;font-size:13px;">Submit for Review →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SUCCESS MODAL ══ -->
+<div class="modal-overlay" id="mkt-success-modal" onclick="if(event.target===this)closeMktSuccess()">
+  <div class="modal-box" style="max-width:420px;">
+    <div class="modal-hdr" style="background:var(--indigo);">
+      <h3 id="mkt-success-title">Listing Submitted!</h3>
+      <button class="modal-close" onclick="closeMktSuccess()">✕</button>
+    </div>
+    <div class="modal-body" style="text-align:center;padding:40px 28px;">
+      <div style="font-size:56px;margin-bottom:16px;">✅</div>
+      <p id="mkt-success-msg" style="font-size:14px;color:var(--text-lt);line-height:1.75;margin-bottom:28px;"></p>
+      <button class="btn-action" onclick="closeMktSuccess()" style="padding:12px 36px;">Done</button>
+    </div>
+  </div>
+</div>
+
+<div id="page-contact" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>Get In Touch</h1>
+      <p class="pg-hdr-sub">Let's start your business's good day</p>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Contact</div>
+    </div>
+  </div>
+
+  <section style="background:var(--sky-pale);">
+    <div class="container">
+      <div class="con-2col">
+        <div class="reveal-left">
+          <div class="section-label">Our Office</div>
+          <h2 class="section-title">Contact Details</h2>
+          <div class="gold-bar"></div>
+          <div class="con-item">
+            <div class="con-icon">📍</div>
+            <div>
+              <div class="con-label">Head Office</div>
+              <div class="con-val">Sudin Consultancy, "Aniruddha",<br>Lane No. 17, C.S. No. 1866/B, Plot No. 551,<br>Jaysingpur – 416101, Maharashtra, India</div>
+            </div>
+          </div>
+          <div class="con-item">
+            <div class="con-icon">📞</div>
+            <div>
+              <div class="con-label">Phone</div>
+              <div class="con-val">
+                <a href="tel:+912322229122">Office: +91 2322 229122</a>
+                <a href="tel:+919921174379">Mobile: +91 9921174379</a>
+                <a href="tel:+919404260822">Mobile: +91 9404260822</a>
+              </div>
+            </div>
+          </div>
+          <div class="con-item">
+            <div class="con-icon">✉️</div>
+            <div>
+              <div class="con-label">Email</div>
+              <div class="con-val">
+                <a href="/cdn-cgi/l/email-protection#21484f474e61525445484f424e4f52544d55404f42580f424e4c"><span class="__cf_email__" data-cfemail="345d5a525b744741505d5a575b5a47415840555a574d1a575b59">[email&#160;protected]</span></a>
+                <a href="/cdn-cgi/l/email-protection#f685869b959f98929f979a8292b6919b979f9ad895999b"><span class="__cf_email__" data-cfemail="3744475a545e59535e565b435377505a565e5b1954585a">[email&#160;protected]</span></a>
+                <a href="/cdn-cgi/l/email-protection#b0c3d8d1d8d1dad9c2d1dff0c3c5d4d9ded3dfdec3c5dcc4d1ded3c99ed3dfdd"><span class="__cf_email__" data-cfemail="6a19020b020b0003180b052a191f0e0304090504191f061e0b04091344090507">[email&#160;protected]</span></a>
+              </div>
+            </div>
+          </div>
+          <!-- Google Maps -->
+          <div style="margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid var(--sky-mid);">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.2!2d74.5575!3d16.7867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zSmF5c2luZ3B1cg!5e0!3m2!1sen!2sin!4v1"
+              width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+        <div class="con-form reveal-right">
+          <h3>Send Us a Message</h3>
+          <div class="frow">
+            <div class="fg"><label>Your Name *</label><input type="text" placeholder="Full Name"></div>
+            <div class="fg"><label>Email Address *</label><input type="email" placeholder="you@example.com"></div>
+          </div>
+          <div class="frow">
+            <div class="fg"><label>Phone Number *</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+            <div class="fg"><label>Subject *</label><input type="text" placeholder="How can we help?"></div>
+          </div>
+          <div class="fg">
+            <label>Industry / Business Type</label>
+            <select>
+              <option value="">Select Industry</option>
+              <option>Sugar Plant</option><option>Manufacturing</option><option>Agriculture</option>
+              <option>Real Estate</option><option>Import / Export</option><option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label>Your Message *</label><textarea placeholder="Tell us about your requirement..."></textarea></div>
+          <button class="f-submit">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="center-head reveal">
+        <div class="section-label">Trust</div>
+        <h2 class="section-title">Our Clients</h2>
+        <div class="gold-bar gold-bar-c"></div>
+      </div>
+      <div class="cli-grid" id="clients-contact"></div>
+    </div>
+  </section>
+</div><!-- /contact -->
+
+<div id="page-faq" class="page">
+  <div class="pg-hdr">
+    <div class="container pg-hdr-in">
+      <h1>Help & FAQs</h1>
+      <div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › FAQs</div>
+    </div>
+  </div>
+  <section style="background:var(--white);">
+    <div class="container" style="max-width:800px;">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What types of industrial units does Sudin deal with?<div class="faq-tog">+</div></div><div class="faq-a">Sudin Consultancy deals in all types of Running, Sick, Closed, Used and NPA industrial plants and machinery. This includes sugar plants, spinning mills, ethanol plants, distilleries, dairy units, rice mills, cold storage, mineral water projects, rubber units and more.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How does Sudin rehabilitate a sick unit?<div class="faq-tog">+</div></div><div class="faq-a">We purchase or lease the sick unit, carry out required modifications, rectifications and overhaul of machinery, and then hand over the unit in working condition to the new party. We have done this successfully for sugar, plastics, milk, bakery, rice mill, spinning mill and many more industries.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is the range of sugar plants Sudin handles?<div class="faq-tog">+</div></div><div class="faq-a">We handle sugar plant engineering, design, fabrication, erection and commissioning from 500 TCD (Tonnes Cane per Day) to 5000 TCD. We also work on Jaggery and Khandasari plants, Co-generation plants, Distilleries and Ethanol plants.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Does Sudin work internationally?<div class="faq-tog">+</div></div><div class="faq-a">Yes. Sudin has completed international projects including with Binh Dinh Sugar Joint Stock Company in Vietnam. We have also worked across multiple states in India — Maharashtra, Karnataka, Telangana and Andaman & Nicobar Islands.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How can I list my industrial unit for sale?<div class="faq-tog">+</div></div><div class="faq-a">You can contact us directly via phone (+91 9404260822), email (<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bed7d0d8d1fecdcbdad7d0ddd1d0cdcbd2cadfd0ddc790ddd1d3">[email&#160;protected]</a>) or through the contact form on our website. Our team will evaluate your unit and guide you through the listing process.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is Sudin a certified company?<div class="faq-tog">+</div></div><div class="faq-a">Yes, Sudin Business Solutions / Sudin Consultancy is an ISO 9001:2008 Certified Company. This certification reflects our commitment to quality management systems and consistent service delivery across all our projects.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What sectors does Sudin Group operate in?<div class="faq-tog">+</div></div><div class="faq-a">Sudin Group operates in 7+ sectors: Industrial Consultancy & Engineering, Real Estate & Infrastructure, Agriculture & Food Processing, Solar Energy, Import/Export, Education, and Publication (Express Industry weekly newspaper).</div></div>
+    </div>
+  </section>
+</div>
+
+<div id="page-terms" class="page">
+  <div class="pg-hdr"><div class="container pg-hdr-in"><h1>Terms & Conditions</h1><div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Terms</div></div></div>
+  <section style="background:var(--white);"><div class="container"><div class="leg-wrap">
+    <h1>Terms & Conditions</h1><p>Last updated: January 2026</p>
+    <h2>1. Acceptance of Terms</h2><p>By accessing this website, you agree to be bound by these Terms and Conditions and all applicable laws and regulations.</p>
+    <h2>2. Use of the Website</h2><p>This website is provided for informational purposes about Sudin Business Solutions and its services. All listings and business details are provided in good faith. Sudin Business Solutions acts as an intermediary and does not guarantee any transaction.</p>
+    <h2>3. Listing Information</h2><p>All business listings on this platform are submitted by sellers. Sudin Business Solutions verifies listings to the best of its ability but does not guarantee the accuracy of all details. Buyers are advised to conduct their own due diligence before proceeding with any transaction.</p>
+    <h2>4. Intellectual Property</h2><p>All content on this website — including text, images, logos and design — is the property of Sudin Business Solutions / SPMC India Ltd. and is protected under applicable intellectual property laws.</p>
+    <h2>5. Limitation of Liability</h2><p>Sudin Business Solutions shall not be liable for any direct, indirect, incidental or consequential damages arising from the use of this website or any transactions facilitated through it.</p>
+    <h2>6. Contact</h2><p>For queries regarding these terms, contact us at <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3a53545c557a494f5e5354595554494f564e5b54594314595557">[email&#160;protected]</a>.</p>
+  </div></div></section>
+</div>
+
+<div id="page-privacy" class="page">
+  <div class="pg-hdr"><div class="container pg-hdr-in"><h1>Privacy Policy</h1><div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Privacy Policy</div></div></div>
+  <section style="background:var(--white);"><div class="container"><div class="leg-wrap">
+    <h1>Privacy Policy</h1><p>Last updated: January 2026</p>
+    <h2>1. Information We Collect</h2><p>We collect information you voluntarily provide through our contact and enquiry forms — including name, phone number and email address. We also collect basic usage data through web analytics.</p>
+    <h2>2. How We Use Your Information</h2><p>Your information is used solely to respond to your enquiries, connect you with relevant listings and improve our services. We do not sell or share your personal information with third parties.</p>
+    <h2>3. Data Security</h2><p>We take reasonable precautions to protect your information. However, no transmission over the internet is 100% secure.</p>
+    <h2>4. Cookies</h2><p>This website may use basic cookies to improve your browsing experience. You can disable cookies in your browser settings.</p>
+    <h2>5. Contact</h2><p>For privacy-related queries, contact us at <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="abc2c5cdc4ebd8decfc2c5c8c4c5d8dec7dfcac5c8d285c8c4c6">[email&#160;protected]</a>.</p>
+  </div></div></section>
+</div>
+
+<div id="page-community" class="page">
+  <div class="pg-hdr"><div class="container pg-hdr-in"><h1>Community Guidelines</h1><div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Guidelines</div></div></div>
+  <section style="background:var(--white);"><div class="container"><div class="leg-wrap">
+    <h1>Community Guidelines</h1>
+    <h2>Honest Listings</h2><p>All listings must be accurate and honest. Misleading or fraudulent listings will be removed.</p>
+    <h2>Respectful Communication</h2><p>All users must communicate respectfully. Harassment, abuse or threatening behaviour will result in account suspension.</p>
+    <h2>No Spam</h2><p>Do not post irrelevant or promotional content in enquiries. All communications should be relevant to the listed business.</p>
+    <h2>Due Diligence</h2><p>Both buyers and sellers are encouraged to conduct proper due diligence. Sudin Business Solutions facilitates connections but does not guarantee outcomes.</p>
+  </div></div></section>
+</div>
+
+<div id="page-login" class="page">
+  <div class="pg-hdr"><div class="container pg-hdr-in"><h1>Login</h1><div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Login</div></div></div>
+  <div class="auth-wrap">
+    <div class="container">
+      <div class="auth-box">
+        <h2>Welcome Back</h2>
+        <p class="sub-txt">Login to your Sudin Business Solutions account</p>
+        <div class="fg"><label>Email Address</label><input type="email" placeholder="you@example.com"></div>
+        <div class="fg"><label>Password</label><input type="password" placeholder="Your password"></div>
+        <button class="f-submit">Login →</button>
+        <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--text-lt);">Don't have an account? <a href="#" style="color:var(--action);font-weight:700;" onclick="showPage('page-register')">Register here</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="page-register" class="page">
+  <div class="pg-hdr"><div class="container pg-hdr-in"><h1>Register</h1><div class="breadcrumb"><a href="#" onclick="showPage('page-home')">Home</a> › Register</div></div></div>
+  <div class="auth-wrap">
+    <div class="container">
+      <div class="auth-box">
+        <h2>Create Account</h2>
+        <p class="sub-txt">Join Sudin Business Solutions marketplace</p>
+        <div class="frow">
+          <div class="fg"><label>First Name</label><input type="text" placeholder="First Name"></div>
+          <div class="fg"><label>Last Name</label><input type="text" placeholder="Last Name"></div>
+        </div>
+        <div class="fg"><label>Email Address</label><input type="email" placeholder="you@example.com"></div>
+        <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+        <div class="fg"><label>I am a</label><select><option>Buyer / Investor</option><option>Seller</option><option>Industry Professional</option></select></div>
+        <div class="fg"><label>Password</label><input type="password" placeholder="Create a strong password"></div>
+        <button class="f-submit">Create Account →</button>
+        <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--text-lt);">Already have an account? <a href="#" style="color:var(--action);font-weight:700;" onclick="showPage('page-login')">Login</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="ft-top">
+    <div class="container">
+      <div class="ft-grid">
+        <!-- Col 1 -->
+        <div>
+          <div class="ft-brand">Sudin <span>Business Solutions</span></div>
+          <div class="ft-sudin-meaning">सुदिन · Good Day · Est. 1989</div>
+          <p class="ft-about">India's trusted industrial consultancy for sick unit rehabilitation, sugar plant engineering and business marketplace. ISO 9001:2008 Certified.</p>
+          <div class="ft-ci">📍 <span>"Aniruddha", Lane No.17, C.S.No. 1866/B,<br>Jaysingpur 416101, Maharashtra</span></div>
+          <div class="ft-ci">📞 <a href="tel:+919404260822">+91 9404260822</a></div>
+          <div class="ft-ci">✉️ <a href="/cdn-cgi/l/email-protection#3a53545c557a494f5e5354595554494f564e5b54594314595557"><span class="__cf_email__" data-cfemail="85ecebe3eac5f6f0e1ecebe6eaebf6f0e9f1e4ebe6fcabe6eae8">[email&#160;protected]</span></a></div>
+        </div>
+        <!-- Col 2 -->
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="ft-links">
+            <li><span onclick="showPage('page-home')">Home</span></li>
+            <li><span onclick="showPage('page-about')">About Us</span></li>
+            <li><span onclick="showPage('page-services')">Services</span></li>
+            <li><span onclick="showPage('page-listings')">Business For Sale</span></li>
+            <li><span onclick="showPage('page-contact')">Contact Us</span></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div>
+          <h4>Legal & Support</h4>
+          <ul class="ft-links">
+            <li><span onclick="showPage('page-faq')">Help & FAQs</span></li>
+            <li><span onclick="showPage('page-terms')">Terms & Conditions</span></li>
+            <li><span onclick="showPage('page-privacy')">Privacy Policy</span></li>
+            <li><span onclick="showPage('page-community')">Community Guidelines</span></li>
+          </ul>
+          <h4 style="margin-top:20px;">Sudin Group</h4>
+          <ul class="ft-links">
+            <li><a href="#">SPMC India Ltd.</a></li>
+            <li><a href="#">Sudin Agro India Pvt. Ltd.</a></li>
+            <li><a href="#">Sudin Developers</a></li>
+            <li><a href="#">Vishwa Associates</a></li>
+            <li><a href="#">Express Industry</a></li>
+          </ul>
+        </div>
+        <!-- Col 4 -->
+        <div>
+          <h4>Business Categories</h4>
+          <ul class="ft-links">
+            <li><span onclick="filterTab(null,'Sugar Plant');showPage('page-listings')">Sugar Plants</span></li>
+            <li><span onclick="filterTab(null,'Manufacturing');showPage('page-listings')">Manufacturing</span></li>
+            <li><span onclick="filterTab(null,'Agriculture');showPage('page-listings')">Agriculture</span></li>
+            <li><span onclick="filterTab(null,'Business Services');showPage('page-listings')">Business Services</span></li>
+            <li><span onclick="showPage('page-listings')">Hotels & Food Services</span></li>
+            <li><span onclick="filterTab(null,'Construction & Real Estate');showPage('page-listings')">Construction & Real Estate</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="ft-bottom">
+      <span>© 2026 Sudin Business Solutions. All rights reserved. | SPMC India Ltd.</span>
+      <div style="display:flex;gap:16px;">
+        <a href="#" onclick="showPage('page-terms')">Terms</a>
+        <a href="#" onclick="showPage('page-privacy')">Privacy</a>
+        <a href="#" onclick="showPage('page-faq')">FAQ</a>
+        <a href="#" onclick="showPage('page-contact')">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919404260822" class="wa-float" target="_blank" title="Chat on WhatsApp">💬</a>
+<button class="back-top" id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* ── DATA ── */
+const heroSlides = [
+  { title: '"The Maximum Benefit With Minimum Investment"',  desc: 'Carrying out business with Intelligence, efficiency and integrity is the basic principle of our company.' },
+  { title: 'Convert Your Sick Unit Into Healthy Unit.',      desc: 'We purchase sick unit, modify it and hand over sick unit with working unit.' },
+  { title: 'Business Solutions',                             desc: 'We provide all type of business solution for sick business.' },
+  { title: 'We Provide Quality Services.',                   desc: 'We have 35 years of experience in sugar industry.' }
+];
+
+const listings = [
+  {id:1,title:'5000 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:1112,img:'http://www.sudinbusinesssolutions.com/PropertyImages/1/1_i1pSxnSBXyqxJZX1zBVYGA.jpeg',imgs:['http://www.sudinbusinesssolutions.com/PropertyImages/1/1_i1pSxnSBXyqxJZX1zBVYGA.jpeg','http://www.sudinbusinesssolutions.com/PropertyImages/1/Penguins.jpg'],entity:'Public Limited',industry:'Sugar Plant'},
+  {id:2,title:'3500 TCD Running Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:'http://www.sudinbusinesssolutions.com/PropertyImages/2/10.png',imgs:['http://www.sudinbusinesssolutions.com/PropertyImages/2/10.png'],entity:'',industry:'Sugar Plant'},
+  {id:3,title:'2700 TCD Sugar Plant Running',location:'Maharashtra',type:'Sugar Plant',status:'Entire Sale',views:null,img:'http://www.sudinbusinesssolutions.com/PropertyImages/3/7.png',imgs:['http://www.sudinbusinesssolutions.com/PropertyImages/3/7.png'],entity:'',industry:'Sugar Plant'},
+  {id:4,title:'5000 TCD Running Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:5,title:'3000 TCD Running Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:6,title:'500 TCD Jaggery/Khandasari Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:7,title:'1500 TCD Jaggery/Khandasari Sugar Plant',location:'Maharashtra',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:8,title:'3500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:9,title:'1500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:10,title:'2500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:11,title:'2000 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:12,title:'2500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:13,title:'2500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:14,title:'2500 TCD Sugar Plant',location:'Karnataka',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:15,title:'500 TCD Khandsari Sugar Plant',location:'Maharashtra',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:16,title:'500 TCD Khandsari Sugar Plant',location:'Telangana',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:17,title:'2500 TCD Sugar Plant',location:'India',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:18,title:'2500 TCD Sugar Plant',location:'India',type:'Sugar Plant',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Sugar Plant'},
+  {id:19,title:'20 M.T. Industrial Plant',location:'India',type:'Manufacturing',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Manufacturing'},
+  {id:20,title:'20 M.T. Industrial Plant',location:'India',type:'Manufacturing',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Manufacturing'},
+  {id:22,title:'GS Plant',location:'Andaman & Nicobar',type:'Manufacturing',status:'Entire Sale',views:null,img:null,imgs:[],entity:'',industry:'Manufacturing'},
+];
+
+const clients = [
+  {name:'Vitthal Sahakari Sakhar Karkhana Ltd.',loc:'Maharashtra (1989–90)',work:"NHEC 30''×60'' Milling tandem from cane unloader to RBC erection. Buck Wolf Boiler Erection. Molasses storage tank fabrication and erection.",init:'VS'},
+  {name:'Badami Sugar Ltd.',loc:'Karnataka (1989–90)',work:'Boiling House Drawing, Design and Erection work.',init:'BS'},
+  {name:'Dudganga Vedganga Sahakari Sakhar Karkhana Ltd.',loc:'Maharashtra (1991–92)',work:'Molasses storage tank fabrication. 35T pan dismantling & new 60T pan erection. Old Batch type C/F Dismantling & New WIL Batch type C/F Erection.',init:'DV'},
+  {name:'Kisanveer Sahakari Sakhar Karkhana Ltd.',loc:'Maharashtra (1991–92)',work:'Boiling house — Evaporator Body Erection with structural staging, Vapor and Exhaust Pipe.',init:'KS'},
+  {name:'Bidar Sahakari Sakhar Karkhana Ltd.',loc:'Karnataka (1993)',work:'Full Boiling House Erection with structural fabrication.',init:'BI'},
+  {name:'Godawari Sugar Mills Ltd.',loc:'Maharashtra (1995–96)',work:'Cane Carrier to RBC — all chain slats dismantling, reconditioning and re-erection work.',init:'GS'},
+  {name:'Somayya Organic Chemical, Sameerwadi',loc:'Karnataka (1995–96)',work:'Chimney Erection Work.',init:'SO'},
+  {name:'Nandi Sahakari Sakhar Karkhana Ltd.',loc:'Karnataka (1995–96)',work:'Boiler, all IBR Panel, tubes dismantling and New Erection.',init:'NS'},
+  {name:'Swami Ramanand Bharati Spinning Mill, Tasgaon',loc:'Maharashtra (1996)',work:'Structural Work Fabrication and Erection.',init:'SR'},
+  {name:'Jai Mahesh Shahakari Sakhar Karkhana Ltd.',loc:'Maharashtra (2000)',work:'Total 1000 to 1250 TCD Sugar plant Drawing, Design, Fabrication and Erection. Old machinery dismantling and New Erection with commission and trial season.',init:'JM'},
+  {name:'Belgi Sugar Mills Ltd.',loc:'Karnataka (2002)',work:"Old 30''×60'' Milling tandem dismantling from Chandgad Sugar & Erection at Belgi Sugar. Total Boiling House design and Erection.",init:'BL'},
+  {name:'Mayur Milk Power Plant, Dist. Kolhapur',loc:'Maharashtra (2006)',work:'All structural work of Power Plant.',init:'MM'},
+  {name:'Sharad Shahakari Sakhar Karkhana Ltd.',loc:'Maharashtra (2007)',work:'Total Boiling House, Molasses tank, Spray Pound, Drawing, Design, Fabrication, Rectification, Overhauling and Erection work.',init:'SH'},
+  {name:'Balan Natural Food (P) Limited, Bangalore',loc:'Karnataka (2013–14)',work:'Industrial consultancy and business solutions provided.',init:'BN'},
+  {name:'Binh Dinh Sugar Joint Stock Company',loc:'Vietnam',work:'International project — sugar industry consultancy and engineering support.',init:'BD'},
+];
+
+const categories = [
+  {name:'Agriculture',count:39},{name:'Automobile & Auto Parts',count:15},{name:'Business Services',count:27},
+  {name:'Construction & Real Estate',count:23},{name:'Education',count:18},{name:'Entertainment & Recreation',count:21},
+  {name:'Finance, Insurance & Legal',count:21},{name:'Franchise',count:21},{name:'Healthcare & Pharmaceuticals',count:21},
+  {name:'Hotels & Food Services',count:21},{name:'Information Technology',count:21},{name:'Manufacturing',count:21},
+  {name:'Personal Services',count:21},{name:'Retail / Wholesale',count:21},{name:'Startups',count:21},
+  {name:'Travel & Warehousing',count:21},{name:'Utilities & Energy',count:21},{name:'Sugar Plants',count:18},
+];
+
+/* ── RENDER ── */
+function renderCard(l, onclick) {
+  const imgHtml = l.img
+    ? `<img src="${l.img}" alt="${l.title}" onerror="this.parentElement.innerHTML=noImgPlaceholder('${l.title}')">`
+    : noImgPlaceholder(l.title);
+  return `<div class="lst-card" onclick="${onclick}">
+    <div class="lst-img-wrap">${imgHtml}<span class="lst-badge">${l.status}</span><span class="lst-id">#${l.id}</span></div>
+    <div class="lst-body"><h3>${l.title}</h3><div class="lst-meta"><span>📍 ${l.location}</span><span>🏭 ${l.type}</span></div></div>
+    <div class="lst-foot">
+      <span class="lst-foot-link" onclick="${onclick};event.stopPropagation()">View Details →</span>
+      ${l.views ? `<span class="lst-views">👁 ${l.views} views</span>` : ''}
+    </div>
+  </div>`;
+}
+
+function noImgPlaceholder(title) {
+  return `<div class="lst-placeholder"><div class="ph-icon">🏭</div><div class="ph-text">${title}</div></div>`;
+}
+
+function renderClient(c) {
+  return `<div class="cli-card">
+    <div class="cli-head"><div class="cli-av">${c.init}</div>
+    <div><div class="cli-name">${c.name}</div><div class="cli-loc">${c.loc}</div></div></div>
+    <p class="cli-work">${c.work}</p>
+  </div>`;
+}
+
+function init() {
+  // Featured listings
+  const fl = document.getElementById('featured-listings');
+  if (fl) fl.innerHTML = listings.slice(0, 6).map(l => renderCard(l, `openListing(${l.id})`)).join('');
+
+  // All listings
+  const al = document.getElementById('all-listings');
+  if (al) al.innerHTML = listings.map(l => renderCard(l, `openListing(${l.id})`)).join('');
+
+  // Clients
+  ['clients-home','clients-about','clients-contact'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = clients.map(renderClient).join('');
+  });
+
+  // Hero dots
+  const dd = document.getElementById('hero-dots');
+  if (dd) {
+    const s = document.querySelectorAll('.hero-slide');
+    dd.innerHTML = Array.from(s).map((_, i) =>
+      `<div class="hdot${i===0?' active':''}" onclick="goSlide(${i})"></div>`
+    ).join('');
+  }
+}
+
+/* ── HERO SLIDER ── */
+let hIdx = 0, hTimer;
+
+function updateHeroText(i) {
+  const title = document.getElementById('hero-slide-title');
+  const desc  = document.getElementById('hero-slide-desc');
+  if (title && heroSlides[i]) title.textContent = heroSlides[i].title;
+  if (desc  && heroSlides[i]) desc.textContent  = heroSlides[i].desc;
+}
+
+function resetProgress() {
+  const pb = document.getElementById('hero-progress-bar');
+  if (!pb) return;
+  pb.style.transition = 'none';
+  pb.style.width = '0%';
+  setTimeout(() => {
+    pb.style.transition = 'width 4.8s linear';
+    pb.style.width = '100%';
+  }, 30);
+}
+
+function startHero() {
+  resetProgress();
+  hTimer = setInterval(() => {
+    const s = document.querySelectorAll('.hero-slide');
+    const d = document.querySelectorAll('.hdot');
+    s[hIdx].classList.remove('active'); if(d[hIdx]) d[hIdx].classList.remove('active');
+    hIdx = (hIdx + 1) % s.length;
+    s[hIdx].classList.add('active'); if(d[hIdx]) d[hIdx].classList.add('active');
+    updateHeroText(hIdx);
+    resetProgress();
+  }, 4800);
+}
+
+function goSlide(i) {
+  clearInterval(hTimer);
+  const s = document.querySelectorAll('.hero-slide'), d = document.querySelectorAll('.hdot');
+  s[hIdx].classList.remove('active'); if(d[hIdx]) d[hIdx].classList.remove('active');
+  hIdx = i;
+  s[hIdx].classList.add('active'); if(d[hIdx]) d[hIdx].classList.add('active');
+  updateHeroText(hIdx);
+  startHero();
+}
+
+function startSubSliders() {
+  ['about-slides'].forEach(id => {
+    const w = document.getElementById(id); if (!w) return;
+    let i = 0;
+    const s = w.querySelectorAll('.asl-slide'); if (s.length < 2) return;
+    setInterval(() => { s[i].classList.remove('active'); i=(i+1)%s.length; s[i].classList.add('active'); }, 3800);
+  });
+}
+
+/* ── PAGE NAVIGATION ── */
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const el = document.getElementById(id);
+  if (el) el.classList.add('active');
+  window.scrollTo(0, 0);
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const map = {
+    'page-home':'nav-home','page-about':'nav-about',
+    'page-services':'nav-services','page-listings':'nav-listings',
+    'page-buyers':'nav-listings','page-contact':'nav-contact',
+    'page-listing-detail':'nav-listings','page-marketplace':'nav-marketplace'
+  };
+  if (map[id]) { const e = document.getElementById(map[id]); if (e) e.classList.add('active'); }
+  document.getElementById('nav-links').classList.remove('open');
+  // Re-trigger scroll animations for new page
+  setTimeout(checkReveal, 100);
+  startSubSliders();
+}
+
+/* ── LISTING DETAIL ── */
+function openListing(id) {
+  const l = listings.find(x => x.id === id); if (!l) return;
+  showPage('page-listing-detail');
+
+  const mainImg = l.imgs && l.imgs.length > 0 ? l.imgs[0] : null;
+  const mainImgHtml = mainImg
+    ? `<img src="${mainImg}" class="det-main" id="det-main" alt="${l.title}" onerror="this.style.background='var(--grey-lt)'">`
+    : `<div class="det-main" style="background:var(--sky-pale);display:flex;align-items:center;justify-content:center;font-size:48px;">🏭</div>`;
+
+  const thumbsHtml = (l.imgs || []).map((img, i) =>
+    `<img src="${img}" class="det-thumb${i===0?' active':''}" onclick="swapThumb(this,'${img}')" onerror="this.style.display='none'">`
+  ).join('');
+
+  const catsHtml = categories.map(c =>
+    `<li onclick="showPage('page-listings')">${c.name}<span class="cat-count">${c.count}</span></li>`
+  ).join('');
+
+  const related = listings.filter(x => x.id !== id).slice(0, 3).map(r => renderCard(r, `openListing(${r.id})`)).join('');
+
+  document.getElementById('listing-detail-content').innerHTML = `
+    <div>
+      ${mainImgHtml}
+      ${thumbsHtml ? `<div class="det-thumbs">${thumbsHtml}</div>` : ''}
+      <div class="cats-box" style="margin-top:22px;"><h4>Business By Category</h4><ul class="cat-list">${catsHtml}</ul></div>
+    </div>
+    <div>
+      <div class="det-info">
+        <span class="det-badge">${l.status}</span>
+        <h2>${l.title}</h2>
+        <div class="det-specs">
+          <div class="det-spec"><span class="sk">Listing ID</span><span class="sv">#${l.id}</span></div>
+          <div class="det-spec"><span class="sk">Status</span><span class="sv" style="color:#1a7a4a;">✓ Active & Verified</span></div>
+          ${l.views ? `<div class="det-spec"><span class="sk">Total Views</span><span class="sv">${l.views}</span></div>` : ''}
+          <div class="det-spec"><span class="sk">Industry</span><span class="sv">${l.industry}</span></div>
+          <div class="det-spec"><span class="sk">Location</span><span class="sv">${l.location}</span></div>
+          ${l.entity ? `<div class="det-spec"><span class="sk">Entity Type</span><span class="sv">${l.entity}</span></div>` : ''}
+          <div class="det-spec"><span class="sk">Transaction Type</span><span class="sv">${l.status}</span></div>
+        </div>
+        <a href="https://wa.me/919404260822?text=I am interested in Listing %23${l.id} - ${encodeURIComponent(l.title)}" target="_blank" class="btn-action" style="width:100%;text-align:center;display:block;margin-bottom:10px;">💬 WhatsApp Enquiry</a>
+        <a href="tel:+919404260822" class="btn-outline" style="width:100%;text-align:center;display:block;margin-bottom:16px;">📞 Call Now</a>
+      </div>
+      <div class="enq-form" style="margin-top:16px;">
+        <h4>Send Enquiry</h4>
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full Name"></div>
+        <div class="fg"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div class="fg"><label>Message</label><textarea placeholder="I am interested in this listing..."></textarea></div>
+        <button class="f-submit">Send Enquiry →</button>
+      </div>
+    </div>`;
+
+  document.getElementById('related-listings').innerHTML = related;
+}
+
+function swapThumb(el, src) {
+  document.querySelectorAll('.det-thumb').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  const m = document.getElementById('det-main');
+  if (m) m.src = src;
+}
+
+/* ── FILTER LISTINGS ── */
+let activeType = '';
+function filterTab(el, type) {
+  activeType = type;
+  document.querySelectorAll('.f-tab').forEach(t => t.classList.remove('active'));
+  if (el) el.classList.add('active');
+  filterListings();
+}
+
+function filterListings() {
+  const search = (document.getElementById('search-input')?.value || '').toLowerCase();
+  const industry = document.getElementById('filter-industry')?.value || '';
+  const location = document.getElementById('filter-location')?.value || '';
+  const al = document.getElementById('all-listings'); if (!al) return;
+
+  const filtered = listings.filter(l => {
+    const matchType = !activeType || l.type === activeType;
+    const matchIndustry = !industry || l.industry === industry;
+    const matchLocation = !location || l.location === location;
+    const matchSearch = !search || l.title.toLowerCase().includes(search) || l.location.toLowerCase().includes(search);
+    return matchType && matchIndustry && matchLocation && matchSearch;
+  });
+
+  al.innerHTML = filtered.length
+    ? filtered.map(l => renderCard(l, `openListing(${l.id})`)).join('')
+    : `<div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--text-lt);">
+        <div style="font-size:40px;margin-bottom:12px;">🔍</div>
+        <h3 style="font-family:'Playfair Display',serif;color:var(--indigo-dk);margin-bottom:8px;">No listings found</h3>
+        <p>Try adjusting your filters or search term.</p>
+       </div>`;
+}
+
+function clearFilters() {
+  activeType = '';
+  document.querySelectorAll('.f-tab').forEach(t => t.classList.remove('active'));
+  const first = document.querySelector('.f-tab'); if (first) first.classList.add('active');
+  const si = document.getElementById('search-input'); if (si) si.value = '';
+  const fi = document.getElementById('filter-industry'); if (fi) fi.value = '';
+  const fl = document.getElementById('filter-location'); if (fl) fl.value = '';
+  filterListings();
+}
+
+/* ── NAV ── */
+function toggleMenu() {
+  document.getElementById('nav-links').classList.toggle('open');
+}
+
+/* ── FAQ ── */
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+/* ── SCROLL ANIMATIONS ── */
+function checkReveal() {
+  const activePage = document.querySelector('.page.active');
+  if (!activePage) return;
+  activePage.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 60) el.classList.add('visible');
+  });
+}
+
+function countUp() {
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+    const target = +el.getAttribute('data-target');
+    const step = target / (1800 / 16);
+    let cur = 0;
+    const timer = setInterval(() => {
+      cur += step;
+      if (cur >= target) { cur = target; clearInterval(timer); }
+      el.textContent = Math.floor(cur);
+    }, 16);
+  });
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  init();
+  startHero();
+  startSubSliders();
+  checkReveal();
+  setTimeout(countUp, 400);
+});
+
+window.addEventListener('scroll', () => {
+  checkReveal();
+  const bt = document.getElementById('back-top');
+  if (bt) bt.classList.toggle('show', window.scrollY > 400);
+});
+
+/* ══════════════════════════════════════════
+   MARKETPLACE MODULE
+══════════════════════════════════════════ */
+
+/* ── Auth state (simulate with JS variables) ── */
+let isLoggedIn  = false;
+let isPrimeUser = false;
+
+/* ── Marketplace listings data ── */
+const mktListings = [
+  {id:101,title:'2500 TCD Running Sugar Plant',industry:'Sugar Plant',location:'Maharashtra',deal:'Entire Sale',price:'₹9 Crore',priceVal:900,desc:'Fully operational 2500 TCD sugar plant. IBR-certified boiler, new milling tandem installed 2019. Co-gen ready civil structure in place.',img:'http://www.sudinbusinesssolutions.com/PropertyImages/1/1_i1pSxnSBXyqxJZX1zBVYGA.jpeg',seller:'S. Kale',phone:'+91 9404260822'},
+  {id:102,title:'1500 TCD Sick Sugar Plant — NPA',industry:'Sugar Plant',location:'Karnataka',deal:'Asset Sale',price:'₹3.5 Crore',priceVal:350,desc:'Bank NPA unit. Milling tandem intact, boiling house needs refurbishment. Land 22 acres. SARFAESI action pending — motivated seller.',img:'http://www.sudinbusinesssolutions.com/PropertyImages/2/10.png',seller:'R. Patil',phone:'+91 9921174379'},
+  {id:103,title:'Spinning Mill — 12,000 Spindles',industry:'Textile',location:'Maharashtra',deal:'Entire Sale',price:'₹4.2 Crore',priceVal:420,desc:'Closed spinning mill, all machinery intact. 12,000 ring spindles, humidification plant, captive power. 3.5 acres land included.',img:null,seller:'A. Mehta',phone:'+91 9404260822'},
+  {id:104,title:'Dairy Plant — 1,00,000 LPD',industry:'Dairy',location:'Maharashtra',deal:'Lease',price:'₹45L / year',priceVal:45,desc:'Modern dairy plant, 1 lakh litres per day capacity. Chilling, pasteurisation, UHT lines. Ideal for branded dairy company expansion.',img:null,seller:'V. Shah',phone:'+91 9404260822'},
+  {id:105,title:'Chemical Plant — Gujarat GIDC',industry:'Chemical',location:'Gujarat',deal:'Entire Sale',price:'₹6.8 Crore',priceVal:680,desc:'Specialty chemicals unit in GIDC estate. All environmental clearances in place. 2.2 acres, utilities connected, partial operation.',img:'http://www.sudinbusinesssolutions.com/PropertyImages/3/7.png',seller:'D. Nair',phone:'+91 9921174379'},
+  {id:106,title:'Food Processing Unit — MIDC Satara',industry:'Agriculture',location:'Maharashtra',deal:'Entire Sale',price:'₹2.1 Crore',priceVal:210,desc:'FSSAI-licensed food processing unit. Tomato paste, pulp lines. Cold room 500 MT. Located in MIDC Satara. Motivated exit.',img:null,seller:'P. Jadhav',phone:'+91 9404260822'},
+  {id:107,title:'Co-gen Power Plant — 12 MW',industry:'Sugar Plant',location:'Karnataka',deal:'Joint Venture',price:'On Request',priceVal:0,desc:'12 MW co-generation plant attached to existing sugar factory. Investor or JV partner sought for operating season. Share in profits.',img:null,seller:'B. Kumar',phone:'+91 9404260822'},
+  {id:108,title:'Industrial Land — 8 Acres, Kolhapur',industry:'Real Estate',location:'Maharashtra',deal:'Entire Sale',price:'₹3.8 Crore',priceVal:380,desc:'8 acres industrial land near Kolhapur MIDC. NA conversion done. Road, water, electricity connectivity. Ideal for sugar or food processing.',img:null,seller:'S. More',phone:'+91 9921174379'},
+];
+
+/* ── Deal badge class ── */
+function dealClass(deal) {
+  if (!deal) return '';
+  const d = deal.toLowerCase();
+  if (d.includes('sale'))  return 'mkt-deal-sale';
+  if (d.includes('lease')) return 'mkt-deal-lease';
+  if (d.includes('jv') || d.includes('joint')) return 'mkt-deal-jv';
+  if (d.includes('invest')) return 'mkt-deal-inv';
+  return 'mkt-deal-sale';
+}
+
+/* ── Render one marketplace card ── */
+function renderMktCard(l) {
+  const imgHtml = l.img
+    ? `<img src="${l.img}" class="mkt-card-img" alt="${l.title}" onerror="this.outerHTML='<div class=mkt-card-img-placeholder>🏭</div>'">`
+    : `<div class="mkt-card-img-placeholder">🏭</div>`;
+  return `<div class="mkt-card">
+    ${imgHtml}
+    <span class="mkt-deal-badge ${dealClass(l.deal)}">${l.deal}</span>
+    <div class="mkt-card-body">
+      <h3>${l.title}</h3>
+      <div class="mkt-card-meta"><span>📍 ${l.location}</span><span>🏭 ${l.industry}</span></div>
+      <div class="mkt-price">${l.price}</div>
+    </div>
+    <div class="mkt-card-foot">
+      <button class="btn-indigo" onclick="mktViewDetail(${l.id})" style="flex:1;padding:9px 12px;font-size:12.5px;border-radius:8px;cursor:pointer;border:2px solid var(--indigo);font-weight:700;font-family:'Nunito',sans-serif;transition:.2s;">View Details</button>
+      <a href="https://wa.me/${l.phone.replace(/\D/g,'')}?text=I+am+interested+in+listing+%23${l.id}+${encodeURIComponent(l.title)}" target="_blank" class="btn-action" style="flex:1;text-align:center;padding:9px 12px;font-size:12.5px;text-decoration:none;border-radius:8px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:5px;">💬 Contact</a>
+    </div>
+  </div>`;
+}
+
+/* ── Filter marketplace listings ── */
+function mktFilter() {
+  const ind   = document.getElementById('mkt-f-industry')?.value  || '';
+  const loc   = document.getElementById('mkt-f-location')?.value  || '';
+  const deal  = document.getElementById('mkt-f-deal')?.value      || '';
+  const price = document.getElementById('mkt-f-price')?.value     || '';
+  const grid  = document.getElementById('mkt-grid'); if (!grid) return;
+
+  const filtered = mktListings.filter(l => {
+    if (ind  && l.industry !== ind)  return false;
+    if (loc  && l.location !== loc)  return false;
+    if (deal && l.deal !== deal)     return false;
+    if (price) {
+      const [mn, mx] = price.split('-').map(Number);
+      if (price === '1000+') { if (l.priceVal < 1000 && l.priceVal !== 0) return false; }
+      else if (!isNaN(mn) && !isNaN(mx)) { if (l.priceVal < mn || l.priceVal > mx) return false; }
+    }
+    return true;
+  });
+
+  grid.innerHTML = filtered.length
+    ? filtered.map(renderMktCard).join('')
+    : `<div style="grid-column:1/-1;text-align:center;padding:56px;color:var(--text-lt);">
+         <div style="font-size:40px;margin-bottom:12px;">🔍</div>
+         <h3 style="font-family:'Playfair Display',serif;color:var(--indigo-dk);margin-bottom:8px;">No listings match</h3>
+         <p>Try adjusting your filters.</p>
+       </div>`;
+}
+
+function mktClearFilters() {
+  ['mkt-f-industry','mkt-f-location','mkt-f-deal','mkt-f-price'].forEach(id => {
+    const el = document.getElementById(id); if (el) el.value = '';
+  });
+  mktFilter();
+}
+
+/* ── Tab switch Buy / Sell ── */
+function mktTab(tab) {
+  const buy  = document.getElementById('mkt-buy-section');
+  const sell = document.getElementById('mkt-sell-section');
+  const tBuy  = document.getElementById('mkt-tab-buy');
+  const tSell = document.getElementById('mkt-tab-sell');
+  if (tab === 'buy') {
+    buy.style.display  = 'block';
+    sell.style.display = 'none';
+    tBuy.style.color   = 'var(--action)';
+    tBuy.style.borderBottomColor  = 'var(--action)';
+    tSell.style.color  = 'var(--text-lt)';
+    tSell.style.borderBottomColor = 'transparent';
+  } else {
+    buy.style.display  = 'none';
+    sell.style.display = 'block';
+    tSell.style.color  = 'var(--action)';
+    tSell.style.borderBottomColor  = 'var(--action)';
+    tBuy.style.color   = 'var(--text-lt)';
+    tBuy.style.borderBottomColor  = 'transparent';
+  }
+}
+
+/* ── View listing detail (inline expand) ── */
+function mktViewDetail(id) {
+  const l = mktListings.find(x => x.id === id); if (!l) return;
+  document.getElementById('mkt-success-title').textContent = l.title;
+  document.getElementById('mkt-success-msg').innerHTML =
+    `<strong>📍 ${l.location} &nbsp;|&nbsp; 🏭 ${l.industry} &nbsp;|&nbsp; ${l.deal}</strong><br><br>` +
+    `<span style="color:var(--action);font-size:16px;font-weight:700;">${l.price}</span><br><br>` +
+    `${l.desc}<br><br>` +
+    `<a href="https://wa.me/${l.phone.replace(/\D/g,'')}?text=Interested+in+listing+%23${l.id}" target="_blank" style="display:inline-block;background:var(--action);color:#fff;padding:11px 24px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:6px;">💬 WhatsApp Seller</a>`;
+  document.getElementById('mkt-success-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+/* ── Modal helpers ── */
+function openMktModal() {
+  document.getElementById('mkt-post-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMktModal() {
+  document.getElementById('mkt-post-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeMktSuccess() {
+  document.getElementById('mkt-success-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ── Image preview ── */
+function previewImgs(input) {
+  const preview = document.getElementById('ml-img-preview'); if (!preview) return;
+  preview.innerHTML = '';
+  Array.from(input.files).slice(0, 8).forEach(file => {
+    const reader = new FileReader();
+    reader.onload = e => {
+      const img = document.createElement('img');
+      img.src = e.target.result;
+      img.style.cssText = 'width:72px;height:56px;object-fit:cover;border-radius:6px;border:1.5px solid var(--sky-mid);';
+      preview.appendChild(img);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+/* ── Submit listing ── */
+function submitMktListing() {
+  const title = document.getElementById('ml-title')?.value.trim();
+  const name  = document.getElementById('ml-name')?.value.trim();
+  const phone = document.getElementById('ml-phone')?.value.trim();
+  if (!title || !name || !phone) {
+    alert('Please fill in Title, Your Name, and Phone Number.');
+    return;
+  }
+  closeMktModal();
+  document.getElementById('mkt-success-title').textContent = 'Listing Submitted!';
+  document.getElementById('mkt-success-msg').textContent   =
+    'Your listing has been submitted for review. Our team will verify the details and publish it within 24 hours. You will be contacted on ' + phone + '.';
+  document.getElementById('mkt-success-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+/* ── Render the Prime gate or full marketplace ── */
+function renderMktGate() {
+  const gate    = document.getElementById('mkt-gate');
+  const content = document.getElementById('mkt-content-section');
+  const hdrCta  = document.getElementById('mkt-hdr-cta');
+  if (!gate) return;
+
+  if (!isLoggedIn) {
+    /* Not logged in */
+    gate.innerHTML = `
+      <div class="prime-gate">
+        <div class="prime-gate-icon">🔒</div>
+        <h2>Prime Members Only</h2>
+        <p>The Industrial Marketplace is exclusively available to Sudin Prime members. Login or upgrade to access buy &amp; sell listings, post your plant, and connect with verified buyers.</p>
+        <div class="prime-gate-btns">
+          <button class="btn-indigo" onclick="showPage('page-login');return false;" style="padding:13px 32px;font-size:14px;border-radius:8px;cursor:pointer;border:2px solid var(--indigo);font-weight:700;font-family:'Nunito',sans-serif;background:var(--indigo);color:#fff;transition:.2s;">Login to Your Account</button>
+          <button class="btn-action" onclick="upgradeToPrime()" style="padding:13px 32px;font-size:14px;">⭐ Upgrade to Prime</button>
+        </div>
+        <p style="margin-top:20px;font-size:12px;color:var(--grey-dk);">Demo: &nbsp;
+          <span onclick="demoLogin(false)" style="color:var(--indigo);cursor:pointer;font-weight:700;text-decoration:underline;">Login (Free)</span> &nbsp;|&nbsp;
+          <span onclick="demoLogin(true)"  style="color:var(--action);cursor:pointer;font-weight:700;text-decoration:underline;">Login as Prime</span>
+        </p>
+      </div>`;
+    content.style.display = 'none';
+    if (hdrCta) hdrCta.innerHTML = '';
+
+  } else if (!isPrimeUser) {
+    /* Logged in but not Prime */
+    gate.innerHTML = `
+      <div class="prime-gate">
+        <div class="prime-gate-icon">⭐</div>
+        <h2>Upgrade to Prime</h2>
+        <p>You're logged in, but the Marketplace requires a Prime membership. Upgrade now to post listings, browse all available industrial assets, and connect directly with buyers and sellers.</p>
+        <div class="prime-gate-btns">
+          <button class="btn-action" onclick="upgradeToPrime()" style="padding:13px 36px;font-size:14px;">⭐ Upgrade to Prime Now</button>
+          <button class="btn-outline" onclick="demoLogout()" style="padding:13px 28px;font-size:14px;border-radius:8px;cursor:pointer;border:2px solid var(--indigo);font-weight:700;font-family:'Nunito',sans-serif;background:transparent;color:var(--indigo);transition:.2s;">Logout</button>
+        </div>
+        <p style="margin-top:20px;font-size:12px;color:var(--grey-dk);">
+          <span onclick="demoLogin(true)" style="color:var(--action);cursor:pointer;font-weight:700;text-decoration:underline;">Demo: Activate Prime</span>
+        </p>
+      </div>`;
+    content.style.display = 'none';
+    if (hdrCta) hdrCta.innerHTML = '';
+
+  } else {
+    /* Prime user — full access */
+    gate.innerHTML = `
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px 0 4px;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span class="prime-badge" style="font-size:11px;padding:5px 14px;">⭐ Prime Active</span>
+          <span style="font-size:13px;color:var(--text-lt);">Welcome back — full marketplace access enabled.</span>
+        </div>
+        <button onclick="demoLogout()" style="font-size:12px;color:var(--grey-dk);background:none;border:none;cursor:pointer;text-decoration:underline;font-family:'Nunito',sans-serif;">Logout</button>
+      </div>`;
+    content.style.display = 'block';
+    if (hdrCta) hdrCta.innerHTML = `<button class="btn-action fu1" onclick="openMktModal()" style="white-space:nowrap;">+ Post a Listing</button>`;
+    mktFilter();
+  }
+}
+
+/* ── Demo auth helpers ── */
+function demoLogin(prime) {
+  isLoggedIn  = true;
+  isPrimeUser = prime;
+  renderMktGate();
+}
+function demoLogout() {
+  isLoggedIn  = false;
+  isPrimeUser = false;
+  renderMktGate();
+}
+function upgradeToPrime() {
+  document.getElementById('mkt-success-title').textContent = 'Upgrade to Prime';
+  document.getElementById('mkt-success-msg').textContent   =
+    'To upgrade to Sudin Prime, please contact us on +91 9404260822 or WhatsApp. Our team will activate your Prime membership within 2 hours.';
+  document.getElementById('mkt-success-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+/* ── Patch showPage to render gate when marketplace opens ── */
+const _origShowPage = showPage;
+showPage = function(id) {
+  _origShowPage(id);
+  if (id === 'page-marketplace') setTimeout(renderMktGate, 30);
+};
+
+</script>
+</body>
+</html>
